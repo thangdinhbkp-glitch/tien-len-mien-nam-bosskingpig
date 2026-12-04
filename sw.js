@@ -1,5 +1,5 @@
-const CORE_CACHE = 'tienlen-genshin-core-v229';
-const MEDIA_CACHE = 'tienlen-genshin-media-v7';
+const CORE_CACHE = 'tienlen-genshin-core-v230';
+const MEDIA_CACHE = 'tienlen-genshin-media-v8';
 
 const CORE_ASSETS = [
   './',

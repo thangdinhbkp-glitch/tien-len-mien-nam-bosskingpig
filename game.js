@@ -192,6 +192,8 @@ const BANNER_4STAR_RATEUPS = {
   mitya: ['mitya', 'sandrone', 'odette'],
   lyney: ['lyney', 'furina', 'navia'],
   chiori: ['chiori', 'navia', 'furina'],
+  anastasya: ['anastasya', 'danica', 'mitya'],
+  danica: ['danica', 'anastasya', 'mitya'],
 };
 
 const GENSHIN_FANART_ROSTER = [
@@ -264,6 +266,8 @@ const GENSHIN_FANART_ROSTER = [
   { id: 'mitya', name: 'Mitya (Học Giả Nguyên Lý Biến Đổi)', desc: '[Huyền Thoại] Học giả Snezhnaya phân tích Nguyên Lý Biến Đổi: Khi đang có Sám Cô trên tay, biến 1 lá bài rác thành Tứ Quý và kích hoạt Tinh Siêu Dẫn (×10 cược).', avatarPrice: 88000, skinPrice: 135000, crest: '🧬' },
   { id: 'lyney', name: 'Lyney (Đại Ảo Thuật Gia Fontaine)', desc: '[Huyền Thoại] Đại ảo thuật gia Đại Viện Opera Epiclese tung Ảo Thuật Thùng Năm Lá: Ghép 5 lá bài bất kỳ đồng chất (Thùng 5 lá dưới Heo) đè được bất cứ bộ bài thường nào trên bàn trừ Heo (2).', avatarPrice: 88000, skinPrice: 135000, crest: '🎩' },
   { id: 'chiori', name: 'Chiori (Nhà Thiết Kế Chioriya)', desc: '[Huyền Thoại] Chủ tiệm Chioriya Boutique vung Song Đao: Chọn 6 lá gồm 2 bộ Sảnh 3 lá riêng biệt (VD: 3-4-5 và 6-7-8), cắt ghép Sảnh lớn nhập vào Sảnh nhỏ thành 3 Đôi Thông!', avatarPrice: 88000, skinPrice: 135000, crest: '✂️' },
+  { id: 'anastasya', name: 'Anastasya (Băng Thần Tsaritsa)', desc: '[Thần Thoại] Nữ Hoàng Băng Giá Snezhnaya sở hữu 2 Dạng Kỹ Năng: Dạng 1 [Q] Sắc Lệnh Băng Phong đóng băng lá cao nhất & phạt mất lượt vòng sau nếu bỏ lượt; Dạng 2 [E] Tuyệt Đối Tĩnh Lặng khóa cứng Chiêu Nộ [Q] cả bàn 2 vòng & cường hóa +1 bậc 2 lá bài!', avatarPrice: 98000, skinPrice: 150000, crest: '❄️' },
+  { id: 'danica', name: 'Danica (Nữ Hầu Lôi Xiềng)', desc: '[Huyền Thoại] Nữ hầu chiến đấu Hệ Lôi vùng Snezhnaya kích hoạt Ấn Ký Cộng Hưởng: Trong lượt này được phép đánh 1 bộ bài cùng loại có bậc số BẰNG hoặc THẤP HƠN ĐÚNG 1 BẬC để đè ngược bộ bài trên bàn!', avatarPrice: 88000, skinPrice: 135000, crest: '⚡' },
 ];
 
 const ANIME_CARD_SKINS = [
@@ -1242,8 +1246,8 @@ const GENSHIN_BURSTS = [
     name: 'Mitya — Phân Tích: Nguyên Lý Biến Đổi',
     desc: '[Huyền Thoại] Học giả Snezhnaya phân tích Nguyên Lý Biến Đổi: Khi đang có Sám Cô trên tay, chọn 1 lá bài ngoài Sám Cô rồi bấm Nộ [Q] để biến lá đó thành lá thứ 4 còn thiếu chất hợp thành Tứ Quý chặt Heo/Hàng!',
     price: 165000,
-    mp4Url: 'mitya_burst.mp4?v=199',
-    audioUrl: 'mitya_burst.ogg?v=199',
+    mp4Url: 'mitya_burst.mp4?v=225',
+    audioUrl: 'mitya_burst.ogg?v=225',
     posterUrl: 'fanart/mitya.jpg?v=199',
     theme: 'theme-electro',
     sfxType: 'raiden',
@@ -1278,6 +1282,34 @@ const GENSHIN_BURSTS = [
     tag: '✂️ KỸ NĂNG NỘ • CHIORI (HIYOKU: TWIN BLADES)',
     title: 'CHIORIYA BOUTIQUE: CẮT SẢNH ĐÚC ĐÔI THÔNG',
     quote: '“Theo Đúng Số Đo Của Ngươi — Một Nhát Cắt Dứt Khoát!”',
+  },
+  {
+    id: 'anastasya',
+    name: 'Anastasya — Băng Thần Tsaritsa (2 Dạng Kỹ Năng)',
+    desc: '[Thần Thoại] Băng Thần Snezhnaya sở hữu 2 Dạng Kỹ Năng: [Q] Dạng 1 Sắc Lệnh Băng Phong (đóng băng lá cao nhất mọi đối thủ & ai Bỏ Lượt bị mất lượt đầu vòng sau) | [E] Dạng 2 Tuyệt Đối Tĩnh Lặng (khóa cứng Chiêu Nộ [Q] toàn bộ đối thủ 2 vòng & cộng +1 bậc 2 lá bài nếu còn đối thủ chưa dùng Nộ)!',
+    price: 185000,
+    mp4Url: 'anastasya_burst.mp4?v=225',
+    audioUrl: 'anastasya_burst.ogg?v=225',
+    posterUrl: 'fanart/anastasya.jpg?v=225',
+    theme: 'theme-cryo',
+    sfxType: 'skirk',
+    tag: '❄️ KỸ NĂNG NỘ • ANASTASYA (BĂNG THẦN TSARITSA)',
+    title: 'SẮC LỆNH BĂNG PHONG: ĐÓNG BĂNG TUYỆT ĐỐI',
+    quote: '“Ngai Vàng Băng Giá — Toàn Bộ Thế Gian Hãy Đứng Yên!”',
+  },
+  {
+    id: 'danica',
+    name: 'Danica — Xiềng Lôi: Ấn Ký Cộng Hưởng',
+    desc: '[Huyền Thoại] Nữ hầu chiến đấu Hệ Lôi vùng Snezhnaya kích hoạt Ấn Ký Cộng Hưởng: Trong lượt này, Danica được phép đánh 1 bộ bài cùng loại (Lẻ, Đôi, Sám Cô, Sảnh) có bậc số BẰNG hoặc THẤP HƠN ĐÚNG 1 BẬC để đè ngược bộ bài thường trên bàn!',
+    price: 165000,
+    mp4Url: 'danica_burst.mp4?v=225',
+    audioUrl: 'danica_burst.ogg?v=225',
+    posterUrl: 'fanart/danica.jpg?v=225',
+    theme: 'theme-electro',
+    sfxType: 'raiden',
+    tag: '⚡ KỸ NĂNG NỘ • DANICA (THUNDER CHAIN RESONANCE)',
+    title: 'ẤN KÝ CỘNG HƯỞNG: NGHỊCH ĐÈ BẬC SỐ',
+    quote: '“Xiềng Xích Lôi Đình Đã Khóa — Đừng Hòng Thoát Khỏi Nhịp Của Ta!”',
   },
 ];
 
@@ -1354,6 +1386,8 @@ const CHARACTER_ELEMENTS = {
   mitya: 'electro',
   lyney: 'pyro',
   chiori: 'geo',
+  anastasya: 'cryo',
+  danica: 'electro',
   beidou: 'electro',
   diona: 'cryo',
 };
@@ -1497,6 +1531,8 @@ let activeVentiVortexMerge = false;
 let activeVentiSuckedCardIds = new Set();
 let activeXiaoKarmaMaxRank = null;
 let activeEmilieRequiredSuit = null;
+let activeDanicaResonance = false;
+let activeAnastasyaFrozenCardIds = new Set();
 
 const CHARACTER_SKILLS = {
   raiden: {
@@ -1990,6 +2026,24 @@ const CHARACTER_SKILLS = {
     name: 'Song Đao Cắt Vải: Đúc Đôi Thông',
     shortDesc: 'Chọn đúng 6 lá bài gồm 2 bộ Sảnh 3 lá riêng biệt không trùng bậc số (VD: 3-4-5 và 6-7-8, không tính 3-4-5 với 5-6-7) trên tay rồi bấm [Q]: Chiori cắt ghép 3 lá Sảnh lớn nhập vào 3 lá Sảnh nhỏ tạo thành ngay bộ 3 Đôi Thông của Sảnh nhỏ (33-44-55) chặt Heo!',
   },
+  anastasya: {
+    id: 'anastasya',
+    charName: 'Anastasya (Băng Thần)',
+    icon: '❄️',
+    name: 'Dạng 1: Sắc Lệnh Băng Phong',
+    dualForms: true,
+    form2Icon: '🧊',
+    form2Name: 'Dạng 2: Tuyệt Đối Tĩnh Lặng',
+    form2ShortDesc: 'Đóng băng khóa cứng kỹ năng [Q] của TẤT CẢ đối thủ trong 2 vòng; nếu còn đối thủ chưa dùng skill, cộng ngay +1 bậc cho 2 lá bài ngẫu nhiên trên tay Anastasya!',
+    shortDesc: '2 Dạng Kỹ Năng (chung 1 lần dùng/ván): [Q] Dạng 1 Sắc Lệnh Băng Phong — Đóng băng lá cao nhất trên tay mọi đối thủ trong vòng này & ai Bỏ Lượt bị mất 1 lượt đầu vòng sau | [E] Dạng 2 Tuyệt Đối Tĩnh Lặng — Khóa cứng Chiêu Nộ [Q] cả bàn 2 vòng & +1 bậc cho 2 lá bài nếu còn đối thủ chưa dùng skill!',
+  },
+  danica: {
+    id: 'danica',
+    charName: 'Danica',
+    icon: '⚡',
+    name: 'Ấn Ký Cộng Hưởng',
+    shortDesc: 'Trong lượt này: Cho phép Danica đánh 1 bộ bài cùng loại (Lẻ, Đôi, Sám Cô, Sảnh) có bậc số BẰNG hoặc THẤP HƠN ĐÚNG 1 BẬC để đè ngược bộ bài thường (dưới Heo) trên bàn!',
+  },
 };
 
 function buildReactionVfxHtml(rx) {
@@ -2200,6 +2254,18 @@ function getCardSkinMeta(skinId) {
 
 function getBurstMeta(burstId) {
   if (!burstId || burstId === 'none') return null;
+  if (burstId === 'anastasya_form2') {
+    const base = GENSHIN_BURSTS.find((b) => b.id === 'anastasya') || GENSHIN_BURSTS[0];
+    return {
+      ...base,
+      id: 'anastasya_form2',
+      mp4Url: 'anastasya_burst2.mp4?v=225',
+      audioUrl: 'anastasya_burst2.ogg?v=225',
+      tag: '🧊 KỸ NĂNG NỘ DẠNG 2 • ANASTASYA (TUYỆT ĐỐI TĨNH LẶNG)',
+      title: 'TUYỆT ĐỐI TĨNH LẶNG: PHONG ẤN CHIÊU NỘ',
+      quote: '“Tất Cả Quyền Năng Đều Phải Cúi Đầu Trước Sự Tĩnh Lặng Vĩnh Hằng!”',
+    };
+  }
   return GENSHIN_BURSTS.find((b) => b.id === burstId) || GENSHIN_BURSTS[0];
 }
 
@@ -3023,19 +3089,20 @@ function classifyCombo(cards) {
 function canBeatCombo(candidate, current) {
   if (!candidate) return { ok: false, isChop: false };
 
-  // Pháo Kích Khóa Bài (Navia) & Thiên Tinh Hóa Đá (Zhongli): Không thể đánh ra các lá bài đang bị khóa trong vòng này
+  // Pháo Kích Khóa Bài (Navia), Thiên Tinh Hóa Đá (Zhongli) & Sắc Lệnh Băng Phong (Anastasya): Không thể đánh ra các lá bài đang bị khóa trong vòng này
   if (
     candidate.cards &&
     candidate.cards.some(
       (c) =>
         (activeNaviaLockedCardIds && activeNaviaLockedCardIds.has(c.id)) ||
-        (activeZhongliPetrifiedCardIds && activeZhongliPetrifiedCardIds.has(c.id))
+        (activeZhongliPetrifiedCardIds && activeZhongliPetrifiedCardIds.has(c.id)) ||
+        (activeAnastasyaFrozenCardIds && activeAnastasyaFrozenCardIds.has(c.id))
     )
   ) {
     return {
       ok: false,
       isChop: false,
-      reason: '🔒 Có lá bài đang bị Pháo Kích (Navia) hoặc Thiên Tinh Hóa Đá (Zhongli) khóa cứng trong vòng này!',
+      reason: '🔒 Có lá bài đang bị khóa cứng / đóng băng bởi Kỹ Năng trong vòng này!',
     };
   }
 
@@ -3318,6 +3385,19 @@ function canBeatCombo(candidate, current) {
         ok: true,
         isChop: isBombOverBomb,
         chopReason: isBombOverBomb ? `Đè ${current.label} bằng ${candidate.label}!` : undefined,
+      };
+    }
+    // Ấn Ký Cộng Hưởng (Danica): Trong lượt này được phép đánh bộ cùng loại có bậc BẰNG hoặc THẤP HƠN ĐÚNG 1 BẬC để đè ngược bộ bài thường (dưới Heo)!
+    if (
+      activeDanicaResonance &&
+      !candidate.isBomb &&
+      !current.isBomb &&
+      current.highRank < 12 &&
+      candRank >= curRank - 1
+    ) {
+      return {
+        ok: true,
+        isChop: false,
       };
     }
     return { ok: false, isChop: false };
@@ -4046,6 +4126,12 @@ class TienLenGame {
     this.yelanRevealedByPlayer = {};
     this.naviaFlushStraightTurn = false;
     this.naviaLockedTargetId = null;
+    this.danicaResonanceTurn = false;
+    this.anastasyaFrozenCardIds = new Set();
+    this.anastasyaFreezeOwnerId = null;
+    this.anastasyaNextRoundSkipSeatIds = new Set();
+    this.anastasyaSilenceOwnerId = null;
+    this.anastasyaSilenceRoundsLeft = 0;
     this.naviaLockedCardIds = new Set();
     this.zhongliPetrifiedCardIds = new Set();
     this.shenheSingleOnlyRound = false;
@@ -6920,6 +7006,129 @@ class TienLenGame {
     return cur === 'thang.dinhbkp';
   }
 
+  isVipTutorialRewardAccount(target = null) {
+    let u = '';
+    if (typeof target === 'string') {
+      u = target.trim().replace(/^@+/, '').toLowerCase();
+    } else if (target && typeof target === 'object') {
+      u = String(target.accountUsername || target.username || target.name || '').trim().replace(/^@+/, '').toLowerCase();
+    }
+    if (!u) {
+      u = String(this.currentAccountUsername || localStorage.getItem('tlmn_active_account_v1') || '')
+        .trim()
+        .replace(/^@+/, '')
+        .toLowerCase();
+    }
+    if (!u) {
+      const localP = this.getLocalPlayer ? this.getLocalPlayer() : (this.players && this.players[0]);
+      if (localP && localP.name) {
+        u = String(localP.name).trim().toLowerCase();
+      }
+    }
+    if (!u && this.playerName) {
+      u = String(this.playerName).trim().toLowerCase();
+    }
+    if (!u) return false;
+
+    // Chuẩn hóa bỏ dấu tiếng Việt và dấu cách / ký tự đặc biệt (VD: "Thắng 1" -> "thang1", "thang.vip1" -> "thangvip1")
+    const normalized = u
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/[^a-z0-9]/g, '');
+
+    // Danh sách các tài khoản VIP độc quyền được cấp riêng cho Thắng
+    const vipList = new Set([
+      'thangvip1', 'thangvip2', 'thangvip3',
+      'thang1', 'thang2', 'thang3',
+      'vip1', 'vip2', 'vip3'
+    ]);
+    if (vipList.has(normalized)) return true;
+
+    // Tiền tố tài khoản VIP cá nhân
+    if (normalized.startsWith('thangvip') || normalized.startsWith('vipthang')) {
+      return true;
+    }
+
+    // Kiểm tra cờ isVipTutorialRewardAccount trong database tài khoản
+    try {
+      const accountsDb = this.loadAccountsDb();
+      if (accountsDb) {
+        if (accountsDb[u] && (accountsDb[u].isVipTutorialRewardAccount || accountsDb[u].profile?.isVipTutorialRewardAccount)) {
+          return true;
+        }
+        if (accountsDb[normalized] && (accountsDb[normalized].isVipTutorialRewardAccount || accountsDb[normalized].profile?.isVipTutorialRewardAccount)) {
+          return true;
+        }
+      }
+    } catch (_) {}
+
+    return false;
+  }
+
+  grantVipTutorialCompletionReward() {
+    const rawUser = String(this.currentAccountUsername || localStorage.getItem('tlmn_active_account_v1') || '').trim();
+    if (!this.isVipTutorialRewardAccount(rawUser)) return false;
+
+    // 1. Cấp 200,000 Xu
+    this.savedCoins = Math.max(Number(this.savedCoins) || 0, 200000);
+    const localP = this.getLocalPlayer();
+    if (localP) {
+      localP.coins = Math.max(Number(localP.coins) || 0, 200000);
+    }
+
+    // 2. Mở khóa toàn bộ 69/69 Nhân Vật 5★ Limited
+    if (typeof GENSHIN_BURSTS !== 'undefined' && Array.isArray(GENSHIN_BURSTS)) {
+      GENSHIN_BURSTS.forEach((b) => {
+        if (b && b.id) {
+          this.unlockedBursts.add(b.id);
+        }
+      });
+    }
+
+    // 3. Đánh dấu đã nhận thưởng VIP vào profile & accountsDb
+    this.isVipTutorialGranted = true;
+    const cleanUser = String(this.currentAccountUsername || localStorage.getItem('tlmn_active_account_v1') || '')
+      .trim()
+      .replace(/^@+/, '')
+      .toLowerCase();
+    if (cleanUser) {
+      const accountsDb = this.loadAccountsDb();
+      if (accountsDb[cleanUser]) {
+        accountsDb[cleanUser].isVipTutorialRewardAccount = true;
+        if (!accountsDb[cleanUser].profile) accountsDb[cleanUser].profile = {};
+        accountsDb[cleanUser].profile.isVipTutorialGranted = true;
+        accountsDb[cleanUser].profile.unlockedBursts = Array.from(this.unlockedBursts);
+        accountsDb[cleanUser].profile.coins = this.savedCoins;
+        accountsDb[cleanUser].profile.savedCoins = this.savedCoins;
+        this.saveAccountsDb(accountsDb);
+      }
+    }
+
+    this.saveShopProfile();
+    if (cleanUser) {
+      this.pushAccountToCloud(cleanUser, { claimSession: true }).catch(() => {});
+    }
+
+    // 4. Hiệu ứng âm thanh & thông báo đặc quyền
+    try {
+      if (typeof sfx !== 'undefined' && sfx.win) sfx.win();
+    } catch (_) {}
+    this.showComboBanner('👑 ĐẶC QUYỀN VIP: NHẬN 200,000 XU & MỞ KHÓA TẤT CẢ 69 NHÂN VẬT 5★!');
+    this.addLog(
+      '👑 <strong>[Đặc Quyền VIP Hoàn Thành Hướng Dẫn]</strong> Chúc mừng bạn đã hoàn thành Hướng Dẫn Tân Thủ! Tài khoản VIP của bạn đã được nhận <strong>200,000 Xu</strong> và mở khóa toàn bộ <strong>69/69 Nhân Vật 5★ Limited</strong>!',
+      'log-win'
+    );
+    this.renderAll();
+    setTimeout(() => {
+      if (typeof alert !== 'undefined') {
+        alert(
+          '👑 CHÚC MỪNG BẠN ĐÃ TỐT NGHIỆP KHÓA HUẤN LUYỆN TÂN THỦ!\n\n✨ Đặc quyền riêng cho Tài Khoản VIP của bạn:\n💰 Số dư: 200,000 Xu\n🌟 Nhân vật: Đã mở khóa TẤT CẢ 69 Nhân Vật 5★ Limited (Raiden, Furina, Mavuika, Skirk, Zhongli, Hu Tao,...)\n\n👉 Hãy vào "🎒 Kho Đồ" để chọn nhân vật yêu thích và vào phòng chiến game nhé!'
+        );
+      }
+    }, 400);
+    return true;
+  }
+
   syncAdminReplayButtonsUI() {
     const isAdmin = this.isAdminAccount();
     document.getElementById('btn-admin-replay-learn-lobby')?.classList.toggle('hidden', !isAdmin);
@@ -7269,7 +7478,19 @@ class TienLenGame {
       }
 
       // Tự động khôi phục & đồng bộ các tài khoản lịch sử đã có trên Cloud trước v135 (như @thang.dinhbkp, @quynh2489)
-      const seedCloudUsers = Array.from(new Set(['thang.dinhbkp', 'quynh2489', ...Object.keys(mergedAccounts)])).filter(
+      const seedCloudUsers = Array.from(
+        new Set([
+          'thang.dinhbkp',
+          'quynh2489',
+          'thang.vip1',
+          'thang.vip2',
+          'thang.vip3',
+          'thang1',
+          'thang2',
+          'thang3',
+          ...Object.keys(mergedAccounts),
+        ])
+      ).filter(
         (u) => !this.isBlockedTestAccount(u)
       );
       if (force || !mergedAccounts['quynh2489'] || !mergedAccounts['thang.dinhbkp']) {
@@ -9326,6 +9547,12 @@ class TienLenGame {
         this.beginnerBannerUsed = true;
         this.tutorialStep = 0;
         this.hideTravelerGuide();
+        if (
+          this.isVipTutorialRewardAccount(usernameKey) &&
+          (this.savedCoins < 200000 || this.unlockedBursts.size < GENSHIN_BURSTS.length)
+        ) {
+          this.grantVipTutorialCompletionReward();
+        }
       }
       if (!this.tutorialCompleted && this.unlockedBursts.size === 0 && (this.totalWishes || 0) === 0) {
         this._pendingJoinRoomParam = '';
@@ -9774,8 +10001,13 @@ class TienLenGame {
     const relDay = Math.max(0, vnDay - epochOffset);
     // Trong chu kỳ đầu tiên (relDay < 26), giữ nguyên danh sách 50 tướng xoay tua 25 ngày đầu + Lyney & Chiori ở ngày thứ 26, đồng thời ghim thêm Banner Mitya chạy xuyên suốt đến hết chu kỳ hiện tại!
     const isInitialMityaCycle = relDay < 26;
+    const tsaritsaBannerStartDay = 20791; // 2026-12-04 (UTC+7)
+    const tsaritsaBannerDurationDays = 42;
+    const tsaritsaBannerEndDay = tsaritsaBannerStartDay + tsaritsaBannerDurationDays;
+    const isTsaritsa42DayEvent = vnDay >= tsaritsaBannerStartDay && vnDay < tsaritsaBannerEndDay;
+    const tsaritsaDaysRemaining = Math.max(0, tsaritsaBannerEndDay - vnDay);
     const baseRotationList = isInitialMityaCycle
-      ? limitedList.filter((b) => b.id !== 'mitya')
+      ? limitedList.filter((b) => b.id !== 'mitya' && b.id !== 'anastasya' && b.id !== 'danica')
       : limitedList;
     const totalLimited = baseRotationList.length;
     const bannersPerDay = 2;
@@ -9789,7 +10021,12 @@ class TienLenGame {
     const buildCycleOrder = (cycIdx) => {
       if (cycIdx === 0) {
         const core50 = limitedList.filter(
-          (b) => b.id !== 'mitya' && b.id !== 'lyney' && b.id !== 'chiori'
+          (b) =>
+            b.id !== 'mitya' &&
+            b.id !== 'lyney' &&
+            b.id !== 'chiori' &&
+            b.id !== 'anastasya' &&
+            b.id !== 'danica'
         );
         const tailNew = limitedList.filter((b) => b.id === 'lyney' || b.id === 'chiori');
         const arr = [...core50];
@@ -9846,7 +10083,17 @@ class TienLenGame {
       }
     }
 
-    // Đặc quyền mở FULL toàn bộ Banner 5★ Limited (bao gồm Lyney & Chiori ở đầu danh sách) cho tài khoản test thang.dinhbkp
+    // Banner Sự Kiện Đặc Biệt 42 Ngày: Băng Thần Anastasya & Danica (bắt đầu từ 04/12/2026)
+    if (isTsaritsa42DayEvent) {
+      for (const specialId of ['danica', 'anastasya']) {
+        const spBurst = limitedList.find((b) => b.id === specialId);
+        if (spBurst && !todayBanners.some((b) => b.id === specialId)) {
+          todayBanners.unshift(spBurst);
+        }
+      }
+    }
+
+    // Đặc quyền mở FULL toàn bộ Banner 5★ Limited (bao gồm Anastasya, Danica, Lyney, Chiori, Mitya ở đầu danh sách) cho tài khoản test thang.dinhbkp
     const curUserLower = String(
       this.currentAccountUsername ||
         (typeof localStorage !== 'undefined' ? localStorage.getItem('tlmn_account_username') : '') ||
@@ -9856,7 +10103,7 @@ class TienLenGame {
       .toLowerCase();
     const isFullBannerTestAcc = curUserLower === 'thang.dinhbkp';
     if (isFullBannerTestAcc) {
-      const priorityIds = ['lyney', 'chiori', 'mitya'];
+      const priorityIds = ['anastasya', 'danica', 'lyney', 'chiori', 'mitya'];
       const priorityBanners = priorityIds
         .map((id) => limitedList.find((b) => b.id === id))
         .filter(Boolean);
@@ -9885,6 +10132,8 @@ class TienLenGame {
       daysPerCycle,
       cycleDaysRemaining,
       isInitialMityaCycle,
+      isTsaritsa42DayEvent,
+      tsaritsaDaysRemaining,
       isFullBannerTestAcc,
       totalLimited: limitedList.length,
       todayBanners,
@@ -15476,7 +15725,12 @@ class TienLenGame {
     this.btnCharSkill = document.getElementById('btn-char-skill');
     this.elCharSkillLabel = document.getElementById('char-skill-btn-label');
     if (this.btnCharSkill) {
-      this.btnCharSkill.addEventListener('click', () => this.onHumanUseSkill());
+      this.btnCharSkill.addEventListener('click', () => this.onHumanUseSkill(1));
+    }
+    this.btnCharSkill2 = document.getElementById('btn-char-skill-2');
+    this.elCharSkill2Label = document.getElementById('char-skill-btn-2-label');
+    if (this.btnCharSkill2) {
+      this.btnCharSkill2.addEventListener('click', () => this.onHumanUseSkill(2));
     }
     document.getElementById('btn-close-char-detail')?.addEventListener('click', () => {
       document.getElementById('char-skill-detail-modal')?.classList.add('hidden');
@@ -15893,10 +16147,18 @@ class TienLenGame {
           e.preventDefault();
           this.onHumanPass();
         }
-      } else if (e.key === 'q' || e.key === 'Q' || e.key === 'e' || e.key === 'E') {
+      } else if (e.key === 'q' || e.key === 'Q') {
         if (this.btnCharSkill && !this.btnCharSkill.disabled) {
           e.preventDefault();
-          this.onHumanUseSkill();
+          this.onHumanUseSkill(1);
+        }
+      } else if (e.key === 'e' || e.key === 'E') {
+        if (this.btnCharSkill2 && !this.btnCharSkill2.classList.contains('hidden') && !this.btnCharSkill2.disabled) {
+          e.preventDefault();
+          this.onHumanUseSkill(2);
+        } else if (this.btnCharSkill && !this.btnCharSkill.disabled) {
+          e.preventDefault();
+          this.onHumanUseSkill(1);
         }
       }
     });
@@ -16021,8 +16283,9 @@ class TienLenGame {
     if (targetMode === 'human') {
       if (!this.tutorialCompleted) {
         this.tutorialCompleted = true;
-        this.tutorialStep = 0;
+        this.tutorialStep = 7;
         this.hideTravelerGuide();
+        this.grantVipTutorialCompletionReward();
         this.saveShopProfile({ preserveSavedCoins: true });
       }
       if (!this.isMultiplayer && this.isMidMatch()) {
@@ -16538,6 +16801,13 @@ class TienLenGame {
       this.updateArenaBackdropCharacters();
       this.updateBetBadges();
     this.tighnariBonusByPlayer = {};
+
+    if (
+      this.isVipTutorialRewardAccount(this.currentAccountUsername) &&
+      ((Number(this.savedCoins) || 0) < 200000 || this.unlockedBursts.size < (typeof GENSHIN_BURSTS !== 'undefined' ? GENSHIN_BURSTS.length : 69))
+    ) {
+      this.grantVipTutorialCompletionReward();
+    }
       this.renderSoloPlayerCountUI();
       this.renderAll();
       this.updateMidMatchLockUI();
@@ -17519,6 +17789,21 @@ class TienLenGame {
         `<span class="round-skill-pill">💧 Luật Sân Khấu Furina: Đảo ngược chất (♠&gt;♣&gt;♦&gt;♥) &amp; Cấm đánh Heo lẻ (2)</span>`
       );
     }
+    if (this.anastasyaFrozenCardIds && this.anastasyaFrozenCardIds.size > 0) {
+      pills.push(
+        `<span class="round-skill-pill">❄️ Sắc Lệnh Băng Phong (Anastasya): Đang đóng băng ${this.anastasyaFrozenCardIds.size} lá bài cao nhất của đối thủ &amp; phạt mất lượt vòng sau nếu Bỏ Lượt!</span>`
+      );
+    }
+    if (this.anastasyaSilenceRoundsLeft > 0) {
+      pills.push(
+        `<span class="round-skill-pill">🧊 Tuyệt Đối Tĩnh Lặng (Anastasya): Khóa cứng Chiêu Nộ [Q] toàn bộ đối thủ (còn ${this.anastasyaSilenceRoundsLeft} vòng)!</span>`
+      );
+    }
+    if (this.danicaResonanceTurn) {
+      pills.push(
+        `<span class="round-skill-pill">⚡ Ấn Ký Cộng Hưởng (Danica): Lượt này được đánh bộ cùng loại bằng hoặc thấp hơn 1 bậc đè ngược bàn!</span>`
+      );
+    }
     if (this.yaeForcePlayRound) {
       pills.push(
         `<span class="round-skill-pill">🌸 Hồ Ly Yae Miko: Cấm nhịn bài (Có nước đi hợp lệ bắt buộc phải đánh!)</span>`
@@ -17784,6 +18069,8 @@ class TienLenGame {
     activeCitlaliTwoPairs = Boolean(this.citlaliTwoPairsTurn);
     activeVentiVortexMerge = Boolean(this.ventiVortexMergeTurn);
     activeVentiSuckedCardIds = this.ventiSuckedCardIds || new Set();
+    activeDanicaResonance = Boolean(this.danicaResonanceTurn);
+    activeAnastasyaFrozenCardIds = this.anastasyaFrozenCardIds || new Set();
     activeBaizhuShield = Boolean(
       this.baizhuShieldOwnerId !== null && this.trickOwnerId === this.baizhuShieldOwnerId
     );
@@ -18095,8 +18382,18 @@ class TienLenGame {
     };
   }
 
-  canUseCharacterSkill(player, customSelectedIds = null) {
+  canUseCharacterSkill(player, customSelectedIds = null, skillSlot = 1) {
     if (!player || !player.active || player.skillUsed || this.isGameOver) return { ok: false, reason: 'Đã dùng kỹ năng trong ván này' };
+    if (
+      this.anastasyaSilenceRoundsLeft > 0 &&
+      this.anastasyaSilenceOwnerId !== null &&
+      player.id !== this.anastasyaSilenceOwnerId
+    ) {
+      return {
+        ok: false,
+        reason: `🧊 Tuyệt Đối Tĩnh Lặng (Anastasya): Chiêu Nộ [Q] của bạn đang bị Băng Thần đóng băng khóa cứng (còn ${this.anastasyaSilenceRoundsLeft} vòng)!`,
+      };
+    }
     const rawSel = customSelectedIds !== null ? customSelectedIds : this.selectedCardIds;
     const selSet =
       rawSel instanceof Set
@@ -18729,36 +19026,43 @@ class TienLenGame {
     }
     if (charId === 'mitya') {
       if (player.hand.length < 4) {
-        return { ok: false, reason: 'Cần còn ít nhất 4 lá bài trên tay (1 Sám Cô + 1 lá chọn thêm) để đúc Tứ Quý!' };
+        return { ok: false, reason: 'Cần còn ít nhất 4 lá bài trên tay để Mitya phân tích và đúc Tứ Quý!' };
       }
       const anyMityaPlan = this.findMityaTripleAndJunk(player.hand);
       if (!anyMityaPlan) {
         return {
           ok: false,
-          reason: 'Cần đang có sẵn ít nhất 1 bộ Sám Cô (3 lá cùng số dưới 2) và 1 lá bài khác trên tay để biến đổi thành Tứ Quý!',
+          reason: 'Cần có các lá bài dưới Heo (2) trên tay để Mitya đúc Tứ Quý!',
         };
       }
-      if (isHumanManualCheck) {
-        const selCards = player.hand.filter((c) => selSet.has(c.id));
-        if (selCards.length !== 1) {
-          return {
-            ok: false,
-            reason: `Hãy bấm chọn đúng 1 lá bài ngoài bộ Sám Cô trên tay (cầm lá đó lên) rồi bấm Kỹ Năng [Q] để Mitya biến lá đó thành Tứ Quý (đang chọn ${selCards.length}/1 lá)!`,
-          };
-        }
-        if (this.mustPlay3Spade && selCards[0].value === 0) {
-          return {
-            ok: false,
-            reason: 'Ván đầu bắt buộc đánh 3♠ nên không thể biến đổi lá 3♠!',
-          };
-        }
-        const exactMityaPlan = this.findMityaTripleAndJunk(player.hand, selSet, true);
-        if (!exactMityaPlan) {
-          return {
-            ok: false,
-            reason: 'Lá bài bạn đang chọn thuộc bộ Sám Cô duy nhất trên tay — Hãy bấm chọn 1 lá bài KHÁC ngoài bộ Sám Cô đó để biến thành lá thứ 4 của Tứ Quý!',
-          };
-        }
+    }
+    if (charId === 'danica') {
+      if (this.danicaResonanceTurn) {
+        return { ok: false, reason: 'Ấn Ký Cộng Hưởng đã bật trong lượt này' };
+      }
+      if (!this.currentCombo || this.currentCombo.isBomb || this.currentCombo.highRank >= 12) {
+        return {
+          ok: false,
+          reason: 'Chỉ kích hoạt khi trên bàn đang có bộ bài thường (Lẻ, Đôi, Sám, Sảnh dưới Heo) để Danica đánh bộ cùng loại bằng hoặc thấp hơn 1 bậc đè ngược!',
+        };
+      }
+      const prevDanica = activeDanicaResonance;
+      activeDanicaResonance = true;
+      const danicaMoves = getValidMoves(player.hand, this.currentCombo, this.mustPlay3Spade, false);
+      activeDanicaResonance = prevDanica;
+      if (danicaMoves.length === 0) {
+        return {
+          ok: false,
+          reason: 'Không có bộ bài cùng loại (bằng hoặc thấp hơn 1 bậc) trên tay để Danica đè ngược bộ trên bàn!',
+        };
+      }
+    }
+    if (charId === 'anastasya') {
+      if (skillSlot === 1 && this.anastasyaFreezeOwnerId !== null) {
+        return { ok: false, reason: 'Sắc Lệnh Băng Phong đã kích hoạt trong vòng này' };
+      }
+      if (skillSlot === 2 && this.anastasyaSilenceRoundsLeft > 0) {
+        return { ok: false, reason: 'Tuyệt Đối Tĩnh Lặng đang có hiệu lực trên bàn' };
       }
     }
     if (charId === 'lyney') {
@@ -19008,125 +19312,109 @@ class TienLenGame {
           : new Set();
     const byRank = new Map();
     for (const c of hand) {
-      if (c.rankIndex >= 12) continue;
+      if (c.rankIndex >= 12) continue; // Mitya chỉ đúc Tứ Quý của các bậc số dưới 2 (3 -> A)
       if (!byRank.has(c.rankIndex)) byRank.set(c.rankIndex, []);
       byRank.get(c.rankIndex).push(c);
     }
+    if (byRank.size === 0) return null;
+
     const tripleRanks = [];
+    const pairRanks = [];
+    const singleRanks = [];
+    const fourRanks = [];
     for (const [rIdx, cards] of byRank.entries()) {
-      if (cards.length === 3) {
-        tripleRanks.push(rIdx);
-      }
-    }
-    if (tripleRanks.length === 0) return null;
-
-    const singleSelectedCard =
-      selSet.size === 1 ? hand.find((c) => selSet.has(c.id)) : null;
-
-    if (singleSelectedCard) {
-      const validTripleRanks = tripleRanks
-        .filter((rIdx) => rIdx !== singleSelectedCard.rankIndex)
-        .sort((a, b) => b - a);
-      if (validTripleRanks.length === 0) {
-        return null;
-      }
-      const targetRankIdx = validTripleRanks[0];
-      const tripleCards = byRank.get(targetRankIdx);
-      const existingSuits = new Set(tripleCards.map((c) => c.suitIndex));
-      let missingSuitIdx = 3;
-      for (const s of [3, 2, 1, 0]) {
-        if (!existingSuits.has(s)) {
-          missingSuitIdx = s;
-          break;
-        }
-      }
-      return {
-        targetRankIdx,
-        tripleCards,
-        junkCard: singleSelectedCard,
-        missingSuitIdx,
-      };
+      if (cards.length >= 4) fourRanks.push(rIdx);
+      else if (cards.length === 3) tripleRanks.push(rIdx);
+      else if (cards.length === 2) pairRanks.push(rIdx);
+      else if (cards.length === 1) singleRanks.push(rIdx);
     }
 
-    if (requireSingleSelected) return null;
+    let targetRankIdx = null;
+    let baseCards = [];
+    let neededCount = 0;
 
-    tripleRanks.sort((a, b) => {
-      const aSel = byRank.get(a).filter((c) => selSet.has(c.id)).length;
-      const bSel = byRank.get(b).filter((c) => selSet.has(c.id)).length;
-      if (bSel !== aSel) return bSel - aSel;
-      return b - a;
+    // 1. Nếu có Sám Cô (3 lá): ưu tiên số 1 (chỉ cần biến đổi 1 lá rác)
+    if (tripleRanks.length > 0) {
+      tripleRanks.sort((a, b) => {
+        const aSel = byRank.get(a).filter((c) => selSet.has(c.id)).length;
+        const bSel = byRank.get(b).filter((c) => selSet.has(c.id)).length;
+        if (bSel !== aSel) return bSel - aSel;
+        return b - a;
+      });
+      targetRankIdx = tripleRanks[0];
+      baseCards = byRank.get(targetRankIdx).slice(0, 3);
+      neededCount = 1;
+    } else if (pairRanks.length > 0) {
+      // 2. Nếu có Đôi (2 lá): lấy Đôi cao nhất (biến đổi 2 lá rác thành 2 lá còn thiếu)
+      pairRanks.sort((a, b) => {
+        const aSel = byRank.get(a).filter((c) => selSet.has(c.id)).length;
+        const bSel = byRank.get(b).filter((c) => selSet.has(c.id)).length;
+        if (bSel !== aSel) return bSel - aSel;
+        return b - a;
+      });
+      targetRankIdx = pairRanks[0];
+      baseCards = byRank.get(targetRankIdx).slice(0, 2);
+      neededCount = 2;
+    } else if (singleRanks.length > 0) {
+      // 3. Nếu toàn lá lẻ: lấy lá lẻ cao nhất dưới 2 (biến đổi 3 lá rác thành 3 lá còn thiếu)
+      singleRanks.sort((a, b) => {
+        const aSel = selSet.has(byRank.get(a)[0].id) ? 1 : 0;
+        const bSel = selSet.has(byRank.get(b)[0].id) ? 1 : 0;
+        if (bSel !== aSel) return bSel - aSel;
+        return b - a;
+      });
+      targetRankIdx = singleRanks[0];
+      baseCards = byRank.get(targetRankIdx).slice(0, 1);
+      neededCount = 3;
+    } else if (fourRanks.length > 0) {
+      targetRankIdx = fourRanks[0];
+      baseCards = byRank.get(targetRankIdx).slice(0, 4);
+      neededCount = 0;
+    }
+
+    if (targetRankIdx === null || baseCards.length === 0) return null;
+
+    const baseIdSet = new Set(baseCards.map((c) => c.id));
+    let candidateJunks = hand.filter(
+      (c) => !baseIdSet.has(c.id) && !(this.mustPlay3Spade && c.value === 0)
+    );
+
+    if (candidateJunks.length < neededCount) {
+      candidateJunks = hand.filter((c) => !baseIdSet.has(c.id));
+    }
+    if (candidateJunks.length < neededCount) return null;
+
+    // Sắp xếp junk cards: ưu tiên lá người chơi đang cầm lên (selSet), tránh đổi Heo (2), ưu tiên lá điểm thấp
+    candidateJunks.sort((a, b) => {
+      const aSel = selSet.has(a.id) ? 0 : 1;
+      const bSel = selSet.has(b.id) ? 0 : 1;
+      if (aSel !== bSel) return aSel - bSel;
+
+      const aIsTwo = a.rankIndex === 12 ? 1 : 0;
+      const bIsTwo = b.rankIndex === 12 ? 1 : 0;
+      if (aIsTwo !== bIsTwo) return aIsTwo - bIsTwo;
+
+      return a.value - b.value;
     });
 
-    const targetRankIdx = tripleRanks[0];
-    const tripleCards = byRank.get(targetRankIdx);
-    const tripleIdSet = new Set(tripleCards.map((c) => c.id));
-    const otherCards = hand.filter((c) => !tripleIdSet.has(c.id));
-    if (otherCards.length === 0) return null;
+    const chosenJunks = candidateJunks.slice(0, neededCount);
 
-    const selectedJunk = otherCards.find(
-      (c) => selSet.has(c.id) && !(this.mustPlay3Spade && c.value === 0)
-    );
-    let junkCard = selectedJunk || null;
-    if (!junkCard) {
-      const remWithoutTriple = otherCards;
-      const remStruct = this.analyzeBotHandStructure(remWithoutTriple);
-      const freq = new Map();
-      for (const c of otherCards) {
-        freq.set(c.rankIndex, (freq.get(c.rankIndex) || 0) + 1);
-      }
-      const sortedCandidates = [...otherCards].sort((a, b) => {
-        const aMust3S = this.mustPlay3Spade && a.value === 0 ? 1 : 0;
-        const bMust3S = this.mustPlay3Spade && b.value === 0 ? 1 : 0;
-        if (aMust3S !== bMust3S) return aMust3S - bMust3S;
-
-        const aIsTwo = a.rankIndex === 12 ? 1 : 0;
-        const bIsTwo = b.rankIndex === 12 ? 1 : 0;
-        if (aIsTwo !== bIsTwo) return aIsTwo - bIsTwo;
-
-        const aInBomb = remStruct.bombRanks.has(a.rankIndex) ? 1 : 0;
-        const bInBomb = remStruct.bombRanks.has(b.rankIndex) ? 1 : 0;
-        if (aInBomb !== bInBomb) return aInBomb - bInBomb;
-
-        const aInStraight = remStruct.criticalStraightRanks.has(a.rankIndex) ? 1 : 0;
-        const bInStraight = remStruct.criticalStraightRanks.has(b.rankIndex) ? 1 : 0;
-        const aCount = freq.get(a.rankIndex) || 1;
-        const bCount = freq.get(b.rankIndex) || 1;
-
-        // Ưu tiên số 1: Lá lẻ cô lập hoàn toàn (count === 1 và không nằm trong Sảnh)
-        const aIsolated = aCount === 1 && !aInStraight ? 0 : 1;
-        const bIsolated = bCount === 1 && !bInStraight ? 0 : 1;
-        if (aIsolated !== bIsolated) return aIsolated - bIsolated;
-
-        // Nếu buộc phải rút từ bộ khác, tính tổng số lượt đánh và số rác của phần bài còn lại
-        const remA = remWithoutTriple.filter((c) => c.id !== a.id);
-        const remB = remWithoutTriple.filter((c) => c.id !== b.id);
-        const planA = this.planOptimalHandPartition(remA, false);
-        const planB = this.planOptimalHandPartition(remB, false);
-        if (planA.totalTurns !== planB.totalTurns) return planA.totalTurns - planB.totalTurns;
-        if (planA.trashSinglesCount !== planB.trashSinglesCount) {
-          return planA.trashSinglesCount - planB.trashSinglesCount;
-        }
-        if (aCount !== bCount) return aCount - bCount;
-        if (a.rankIndex !== b.rankIndex) return a.rankIndex - b.rankIndex;
-        return a.suitIndex - b.suitIndex;
-      });
-      junkCard = sortedCandidates[0];
-    }
-    if (!junkCard) return null;
-
-    const existingSuits = new Set(tripleCards.map((c) => c.suitIndex));
-    let missingSuitIdx = 3;
+    const existingSuits = new Set(baseCards.map((c) => c.suitIndex));
+    const missingSuits = [];
     for (const s of [3, 2, 1, 0]) {
       if (!existingSuits.has(s)) {
-        missingSuitIdx = s;
-        break;
+        missingSuits.push(s);
       }
     }
+
     return {
       targetRankIdx,
-      tripleCards,
-      junkCard,
-      missingSuitIdx,
+      baseCards,
+      tripleCards: baseCards,
+      junkCard: chosenJunks[0] || null,
+      junkCards: chosenJunks,
+      missingSuitIdx: missingSuits[0] !== undefined ? missingSuits[0] : 3,
+      missingSuits,
     };
   }
 
@@ -19287,13 +19575,13 @@ class TienLenGame {
     this.useCharacterSkill(human, Array.from(this.selectedCardIds), tid);
   }
 
-  onHumanUseSkill() {
+  onHumanUseSkill(skillSlot = 1) {
     if (this.isGameOver || this.isBurstPlaying) return;
     const human = this.getLocalPlayer();
     const humanCharId = this.getPlayerActiveCharId(human);
     const canBaizhuOutTurn = humanCharId === 'baizhu' && human && human.passed && this.currentCombo !== null;
     if (this.currentTurn !== this.mySeatId && !canBaizhuOutTurn) return;
-    const check = this.canUseCharacterSkill(human);
+    const check = this.canUseCharacterSkill(human, null, skillSlot);
     if (!check.ok) {
       alert(`⚠️ Chưa thể kích hoạt Kỹ Năng: ${check.reason}`);
       return;
@@ -19323,10 +19611,11 @@ class TienLenGame {
         charId: check.charId,
         selectedIds,
         targetSeatId: autoTargetId,
+        skillSlot,
       });
       return;
     }
-    this.useCharacterSkill(human, Array.from(this.selectedCardIds), autoTargetId);
+    this.useCharacterSkill(human, Array.from(this.selectedCardIds), autoTargetId, skillSlot);
   }
 
   applyElementalReactionBonus(attacker, prevPlayer, rx) {
@@ -19352,10 +19641,11 @@ class TienLenGame {
     return rxBonus;
   }
 
-  useCharacterSkill(player, preferredCardIds = [], preferredTargetId = null) {
+  useCharacterSkill(player, preferredCardIds = [], preferredTargetId = null, skillSlot = 1) {
     const check = this.canUseCharacterSkill(
       player,
-      preferredCardIds && preferredCardIds.length > 0 ? preferredCardIds : null
+      preferredCardIds && preferredCardIds.length > 0 ? preferredCardIds : null,
+      skillSlot
     );
     if (!check.ok) return false;
 
@@ -19429,6 +19719,12 @@ class TienLenGame {
       this.trickOwnerId = player.id;
       this.raidenSlashMustSingle = false;
       this.naviaLockedTargetId = null;
+    this.danicaResonanceTurn = false;
+    this.anastasyaFrozenCardIds = new Set();
+    this.anastasyaFreezeOwnerId = null;
+    this.anastasyaNextRoundSkipSeatIds = new Set();
+    this.anastasyaSilenceOwnerId = null;
+    this.anastasyaSilenceRoundsLeft = 0;
       this.naviaLockedCardIds = new Set();
       activeNaviaLockedCardIds = this.naviaLockedCardIds;
       this.zhongliPetrifiedCardIds = new Set();
@@ -21149,20 +21445,32 @@ class TienLenGame {
         preferredCardIds.length > 0 ? preferredCardIds : this.selectedCardIds
       );
       if (mityaPlan) {
-        const { targetRankIdx, tripleCards, junkCard, missingSuitIdx } = mityaPlan;
-        const oldJunkStr = `${junkCard.rank}${junkCard.suit}`;
+        const { targetRankIdx, baseCards, junkCards, missingSuits } = mityaPlan;
         const newRankStr = RANKS[targetRankIdx];
-        const newSuitStr = SUITS[missingSuitIdx];
-        junkCard.rankIndex = targetRankIdx;
-        junkCard.rank = newRankStr;
-        junkCard.suitIndex = missingSuitIdx;
-        junkCard.suit = newSuitStr;
-        junkCard.isRed = missingSuitIdx >= 2;
-        junkCard.value = targetRankIdx * 4 + missingSuitIdx;
-        junkCard.id = `${newRankStr}${newSuitStr}_mitya_${Date.now()}`;
-        const fourIds = [...tripleCards.map((c) => c.id), junkCard.id];
-        this.selectedCardIds = new Set(fourIds);
-        skillSummary = `🧬 [Nguyên Lý Biến Đổi] ${player.name} phân tích cấu trúc Sám Cô ${newRankStr}, biến đổi lá bài rác ${oldJunkStr} ➔ ${newRankStr}${newSuitStr} để hợp thành TỨ QUÝ ${newRankStr} hoàn chỉnh ngay trên tay!`;
+        const transformedLogs = [];
+        const nowMs = Date.now();
+
+        junkCards.forEach((jCard, idx) => {
+          const oldStr = `${jCard.rank}${jCard.suit}`;
+          const newSuitIdx = missingSuits[idx] !== undefined ? missingSuits[idx] : idx;
+          const newSuitStr = SUITS[newSuitIdx];
+          jCard.rankIndex = targetRankIdx;
+          jCard.rank = newRankStr;
+          jCard.suitIndex = newSuitIdx;
+          jCard.suit = newSuitStr;
+          jCard.isRed = newSuitIdx >= 2;
+          jCard.value = targetRankIdx * 4 + newSuitIdx;
+          jCard.id = `${newRankStr}${newSuitStr}_mitya_${nowMs}_${idx}`;
+          transformedLogs.push(`${oldStr} ➔ ${newRankStr}${newSuitStr}`);
+        });
+
+        const fourIds = [...baseCards.map((c) => c.id), ...junkCards.map((c) => c.id)];
+        player.hand = sortHandByMode(player.hand, player.id === this.mySeatId ? this.sortMode : 'asc');
+        if (player.id === this.mySeatId) {
+          this.selectedCardIds = new Set(fourIds);
+          this.companionCardIds.clear();
+        }
+        skillSummary = `🧬 [Nguyên Lý Biến Đổi: Đúc Tứ Quý] ${player.name} áp dụng Định Luật Biến Đổi Snezhnaya: Tái cấu trúc (${transformedLogs.join(', ')}) để đúc thành TỨ QUÝ ${newRankStr} (${fourIds.length} lá) hoàn chỉnh ngay trên tay!`;
       }
     } else if (charId === 'lyney') {
       this.lyneyThreeFlushTurn = true;
@@ -21220,6 +21528,57 @@ class TienLenGame {
         this.companionCardIds.clear();
         const lowRangeLabel = `${RANKS[lowStart]}→${RANKS[lowStart + 2]}`;
         skillSummary = `✂️ [Song Đao Cắt Vải: Đúc Đôi Thông] ${player.name} vung song đao cắt 3 lá Sảnh lớn (${oldHighStr}: ${tailoredLogs.join(', ')}) ghép với Sảnh nhỏ (${oldLowStr}) thành 3 ĐÔI THÔNG (${lowRangeLabel}) ngay trên tay!`;
+      }
+    } else if (charId === 'danica') {
+      this.danicaResonanceTurn = true;
+      activeDanicaResonance = true;
+      this.syncRoundRuleGlobals(player.id);
+      const danicaMoves = getValidMoves(player.hand, this.currentCombo, this.mustPlay3Spade, false);
+      if (danicaMoves.length > 0 && player.id === this.mySeatId) {
+        const chosen = danicaMoves[0];
+        this.selectedCardIds = new Set(chosen.cards.map((c) => c.id));
+        this.companionCardIds.clear();
+      }
+      skillSummary = `⚡ [Ấn Ký Cộng Hưởng] ${player.name} khóa xiềng lôi lên bàn: Trong lượt này được phép đánh 1 bộ bài cùng loại có bậc số BẰNG hoặc THẤP HƠN ĐÚNG 1 BẬC để đè ngược ${this.currentCombo ? this.currentCombo.label : 'bộ bài trên bàn'}!`;
+    } else if (charId === 'anastasya') {
+      if (skillSlot === 2) {
+        this.anastasyaSilenceOwnerId = player.id;
+        this.anastasyaSilenceRoundsLeft = 2;
+        const anyOppHasSkill = activeOpponents.some((opp) => !opp.skillUsed);
+        const boostedLogs = [];
+        if (anyOppHasSkill) {
+          const upgradable = player.hand.filter((c) => c.rankIndex < 11);
+          for (let i = 0; i < 2 && upgradable.length > 0; i++) {
+            const pickIdx = Math.floor(Math.random() * upgradable.length);
+            const card = upgradable.splice(pickIdx, 1)[0];
+            const oldStr = `${card.rank}${card.suit}`;
+            card.rankIndex += 1;
+            card.rank = RANKS[card.rankIndex];
+            card.value = card.rankIndex * 4 + card.suitIndex;
+            card.id = `${card.rank}${card.suit}_anastasya_${Date.now()}_${i}`;
+            boostedLogs.push(`${oldStr}➔${card.rank}${card.suit}`);
+          }
+          player.hand = sortHandByMode(player.hand, player.id === this.mySeatId ? this.sortMode : 'asc');
+        }
+        const boostTxt =
+          boostedLogs.length > 0
+            ? ` & cường hóa +1 bậc cho 2 lá (${boostedLogs.join(', ')})!`
+            : '!';
+        skillSummary = `🧊 [Dạng 2: Tuyệt Đối Tĩnh Lặng] Băng Thần ${player.name} phong ấn khóa cứng Chiêu Nộ [Q] của TẤT CẢ đối thủ trong 2 vòng${boostTxt}`;
+      } else {
+        const frozenIds = [];
+        const frozenLogs = [];
+        activeOpponents.forEach((opp) => {
+          if (opp.hand && opp.hand.length > 0) {
+            const highest = opp.hand.reduce((best, c) => (c.value > best.value ? c : best), opp.hand[0]);
+            frozenIds.push(highest.id);
+            frozenLogs.push(`${opp.name} (${highest.rank}${highest.suit})`);
+          }
+        });
+        this.anastasyaFrozenCardIds = new Set(frozenIds);
+        activeAnastasyaFrozenCardIds = this.anastasyaFrozenCardIds;
+        this.anastasyaFreezeOwnerId = player.id;
+        skillSummary = `❄️ [Dạng 1: Sắc Lệnh Băng Phong] Băng Thần ${player.name} đóng băng lá bài cao nhất của cả bàn (${frozenLogs.join(', ')}) trong vòng này — Đối thủ nào Bỏ Lượt sẽ bị đóng băng mất 1 lượt đầu vòng sau!`;
       }
     }
 
@@ -21347,7 +21706,8 @@ class TienLenGame {
     this.updateArenaBackdropCharacters();
     this.renderRoundSkillStatusBar();
     this.renderAll();
-    this.triggerGenshinBurst(charId, skillSummary, onBurstDone, true);
+    const burstPlayId = charId === 'anastasya' && skillSlot === 2 ? 'anastasya_form2' : charId;
+    this.triggerGenshinBurst(burstPlayId, skillSummary, onBurstDone, true);
     if (!this.tutorialCompleted && this.tutorialStep === 5 && player.id === this.mySeatId) {
       this.tutorialMatch2SkillUsed = true;
       this.tutorialMatch2LeadPlayed = false;
@@ -22747,7 +23107,10 @@ class TienLenGame {
             (this.currentCombo.type === COMBO_TYPES.FOUR_OF_A_KIND &&
               this.currentCombo.highRank < mityaPlan.targetRankIdx));
 
-        const fourIds = [...mityaPlan.tripleCards.map((c) => c.id), mityaPlan.junkCard.id];
+        const fourIds = [
+          ...(mityaPlan.baseCards || mityaPlan.tripleCards).map((c) => c.id),
+          ...(mityaPlan.junkCards || [mityaPlan.junkCard]).map((c) => c.id),
+        ];
         const fourIdSet = new Set(fourIds);
         const remAfterFour = bot.hand.filter((c) => !fourIdSet.has(c.id));
         const remComboAfterFour = remAfterFour.length > 0 ? classifyCombo(remAfterFour) : null;
@@ -22915,6 +23278,13 @@ class TienLenGame {
     this.renderSoloPlayerCountUI();
     this.updateBetBadges();
     this.tighnariBonusByPlayer = {};
+
+    if (
+      this.isVipTutorialRewardAccount(this.currentAccountUsername) &&
+      ((Number(this.savedCoins) || 0) < 200000 || this.unlockedBursts.size < (typeof GENSHIN_BURSTS !== 'undefined' ? GENSHIN_BURSTS.length : 69))
+    ) {
+      this.grantVipTutorialCompletionReward();
+    }
   }
 
   renderSoloPlayerCountUI() {
@@ -23069,6 +23439,13 @@ class TienLenGame {
     this.renderBetTiers();
     this.updateBetBadges();
     this.tighnariBonusByPlayer = {};
+
+    if (
+      this.isVipTutorialRewardAccount(this.currentAccountUsername) &&
+      ((Number(this.savedCoins) || 0) < 200000 || this.unlockedBursts.size < (typeof GENSHIN_BURSTS !== 'undefined' ? GENSHIN_BURSTS.length : 69))
+    ) {
+      this.grantVipTutorialCompletionReward();
+    }
   }
 
   updateBetBadges() {
@@ -23163,6 +23540,13 @@ class TienLenGame {
 
     this.updateBetBadges();
     this.tighnariBonusByPlayer = {};
+
+    if (
+      this.isVipTutorialRewardAccount(this.currentAccountUsername) &&
+      ((Number(this.savedCoins) || 0) < 200000 || this.unlockedBursts.size < (typeof GENSHIN_BURSTS !== 'undefined' ? GENSHIN_BURSTS.length : 69))
+    ) {
+      this.grantVipTutorialCompletionReward();
+    }
   }
 
   // ============================================================================
@@ -23236,6 +23620,13 @@ class TienLenGame {
       document.getElementById('room-password-prompt-box')?.classList.add('hidden');
       this.updateBetBadges();
     this.tighnariBonusByPlayer = {};
+
+    if (
+      this.isVipTutorialRewardAccount(this.currentAccountUsername) &&
+      ((Number(this.savedCoins) || 0) < 200000 || this.unlockedBursts.size < (typeof GENSHIN_BURSTS !== 'undefined' ? GENSHIN_BURSTS.length : 69))
+    ) {
+      this.grantVipTutorialCompletionReward();
+    }
       setTimeout(() => {
         document.getElementById('input-room-password')?.focus();
       }, 40);
@@ -24360,6 +24751,21 @@ class TienLenGame {
       this.roundChoppableStack = state.roundChoppableStack;
     }
     this.syncRoundRuleGlobals(this.currentTurn);
+    if (
+      this.currentCombo !== null &&
+      this.anastasyaNextRoundSkipSeatIds &&
+      this.anastasyaNextRoundSkipSeatIds.has(currentPlayer.id) &&
+      (!this.isMultiplayer || this.isHost)
+    ) {
+      this.anastasyaNextRoundSkipSeatIds.delete(currentPlayer.id);
+      this.addLog(
+        `❄️ <strong>[Sắc Lệnh Băng Phong]</strong> <strong>${currentPlayer.name}</strong> bị đóng băng từ vòng trước — tự động mất lượt đầu vòng này!`,
+        'log-chop'
+      );
+      this.showComboBanner(`❄️ ${currentPlayer.name} BỊ BĂNG PHONG MẤT 1 LƯỢT!`, 'reaction-freeze');
+      this.advanceTurn();
+      return;
+    }
     this.lastSummaryData = state.lastSummaryData || null;
     this.lastBurstEffect = state.lastBurstEffect || null;
     if (this.lastBurstEffect && this.lastBurstEffect.id) {
@@ -24563,6 +24969,13 @@ class TienLenGame {
     this.saveMultiplayerSessionToLocal();
     this.updateBetBadges();
     this.tighnariBonusByPlayer = {};
+
+    if (
+      this.isVipTutorialRewardAccount(this.currentAccountUsername) &&
+      ((Number(this.savedCoins) || 0) < 200000 || this.unlockedBursts.size < (typeof GENSHIN_BURSTS !== 'undefined' ? GENSHIN_BURSTS.length : 69))
+    ) {
+      this.grantVipTutorialCompletionReward();
+    }
     this.updateMidMatchLockUI();
     this.initHostPeer(code);
     fetch(`https://textdb.dev/api/data/tlmn_bkp_ev_${code}`, {
@@ -24877,6 +25290,13 @@ class TienLenGame {
     this.saveMultiplayerSessionToLocal();
     this.updateBetBadges();
     this.tighnariBonusByPlayer = {};
+
+    if (
+      this.isVipTutorialRewardAccount(this.currentAccountUsername) &&
+      ((Number(this.savedCoins) || 0) < 200000 || this.unlockedBursts.size < (typeof GENSHIN_BURSTS !== 'undefined' ? GENSHIN_BURSTS.length : 69))
+    ) {
+      this.grantVipTutorialCompletionReward();
+    }
 
     const joinEvt = {
       id: 'evt_' + Date.now() + '_' + Math.random().toString(36).slice(2, 7),
@@ -25227,6 +25647,13 @@ class TienLenGame {
     this.renderAll();
     this.updateBetBadges();
     this.tighnariBonusByPlayer = {};
+
+    if (
+      this.isVipTutorialRewardAccount(this.currentAccountUsername) &&
+      ((Number(this.savedCoins) || 0) < 200000 || this.unlockedBursts.size < (typeof GENSHIN_BURSTS !== 'undefined' ? GENSHIN_BURSTS.length : 69))
+    ) {
+      this.grantVipTutorialCompletionReward();
+    }
     sfx.click();
   }
 
@@ -25346,6 +25773,13 @@ class TienLenGame {
     document.getElementById('wifi-room-box')?.classList.add('hidden');
     this.updateBetBadges();
     this.tighnariBonusByPlayer = {};
+
+    if (
+      this.isVipTutorialRewardAccount(this.currentAccountUsername) &&
+      ((Number(this.savedCoins) || 0) < 200000 || this.unlockedBursts.size < (typeof GENSHIN_BURSTS !== 'undefined' ? GENSHIN_BURSTS.length : 69))
+    ) {
+      this.grantVipTutorialCompletionReward();
+    }
     this.startNewMatch(true);
   }
 
@@ -27112,6 +27546,13 @@ class TienLenGame {
     this.updateBetBadges();
     this.tighnariBonusByPlayer = {};
 
+    if (
+      this.isVipTutorialRewardAccount(this.currentAccountUsername) &&
+      ((Number(this.savedCoins) || 0) < 200000 || this.unlockedBursts.size < (typeof GENSHIN_BURSTS !== 'undefined' ? GENSHIN_BURSTS.length : 69))
+    ) {
+      this.grantVipTutorialCompletionReward();
+    }
+
     const activePlayers = this.getActivePlayers();
     const localHuman = this.getLocalPlayer();
     if (
@@ -27232,10 +27673,27 @@ class TienLenGame {
     this.naviaFlushStraightTurn = false;
     activeNaviaFlushStraight = false;
     this.naviaLockedTargetId = null;
+    this.danicaResonanceTurn = false;
+    this.anastasyaFrozenCardIds = new Set();
+    this.anastasyaFreezeOwnerId = null;
+    this.anastasyaNextRoundSkipSeatIds = new Set();
+    this.anastasyaSilenceOwnerId = null;
+    this.anastasyaSilenceRoundsLeft = 0;
     this.naviaLockedCardIds = new Set();
     activeNaviaLockedCardIds = this.naviaLockedCardIds;
     this.zhongliPetrifiedCardIds = new Set();
     activeZhongliPetrifiedCardIds = this.zhongliPetrifiedCardIds;
+    this.danicaResonanceTurn = false;
+    activeDanicaResonance = false;
+    this.anastasyaFrozenCardIds = new Set();
+    activeAnastasyaFrozenCardIds = this.anastasyaFrozenCardIds;
+    this.anastasyaFreezeOwnerId = null;
+    if (this.anastasyaSilenceRoundsLeft > 0) {
+      this.anastasyaSilenceRoundsLeft = Math.max(0, this.anastasyaSilenceRoundsLeft - 1);
+      if (this.anastasyaSilenceRoundsLeft === 0) {
+        this.anastasyaSilenceOwnerId = null;
+      }
+    }
     this.shenheSingleOnlyRound = false;
     activeShenheSingleOnly = false;
     this.ganyuGapStraightTurn = false;
@@ -27855,6 +28313,21 @@ class TienLenGame {
     }
 
     this.syncRoundRuleGlobals(this.currentTurn);
+    if (
+      this.currentCombo !== null &&
+      this.anastasyaNextRoundSkipSeatIds &&
+      this.anastasyaNextRoundSkipSeatIds.has(currentPlayer.id) &&
+      (!this.isMultiplayer || this.isHost)
+    ) {
+      this.anastasyaNextRoundSkipSeatIds.delete(currentPlayer.id);
+      this.addLog(
+        `❄️ <strong>[Sắc Lệnh Băng Phong]</strong> <strong>${currentPlayer.name}</strong> bị đóng băng từ vòng trước — tự động mất lượt đầu vòng này!`,
+        'log-chop'
+      );
+      this.showComboBanner(`❄️ ${currentPlayer.name} BỊ BĂNG PHONG MẤT 1 LƯỢT!`, 'reaction-freeze');
+      this.advanceTurn();
+      return;
+    }
     this.saveActiveMatchSnapshot();
     this.updateMidMatchLockUI();
     this.renderAll();
@@ -28012,6 +28485,8 @@ class TienLenGame {
       activeOdetteAnyFourPairs = false;
       this.lyneyThreeFlushTurn = false;
       activeLyneyThreeFlush = false;
+      this.danicaResonanceTurn = false;
+      activeDanicaResonance = false;
       this.citlaliTwoPairsTurn = false;
       activeCitlaliTwoPairs = false;
       this.ventiVortexMergeTurn = false;
@@ -28460,6 +28935,12 @@ class TienLenGame {
       this.turnTimerComboSig = '';
       this.kinichBombOwnerId = null;
       this.naviaLockedTargetId = null;
+    this.danicaResonanceTurn = false;
+    this.anastasyaFrozenCardIds = new Set();
+    this.anastasyaFreezeOwnerId = null;
+    this.anastasyaNextRoundSkipSeatIds = new Set();
+    this.anastasyaSilenceOwnerId = null;
+    this.anastasyaSilenceRoundsLeft = 0;
       this.naviaLockedCardIds = new Set();
       activeNaviaLockedCardIds = this.naviaLockedCardIds;
       this.players.forEach((p) => {
@@ -28562,7 +29043,8 @@ class TienLenGame {
       this.citlaliTwoPairsTurn ||
       this.ventiVortexMergeTurn ||
       this.varkaSumSlashTurn ||
-      this.ayatoCloneReady
+      this.ayatoCloneReady ||
+      this.danicaResonanceTurn
     ) {
       this.mavuikaWrapStraightTurn = false;
       activeMavuikaWrapStraight = false;
@@ -28582,6 +29064,8 @@ class TienLenGame {
       activeOdetteAnyFourPairs = false;
       this.lyneyThreeFlushTurn = false;
       activeLyneyThreeFlush = false;
+      this.danicaResonanceTurn = false;
+      activeDanicaResonance = false;
       this.citlaliTwoPairsTurn = false;
       activeCitlaliTwoPairs = false;
       this.ventiVortexMergeTurn = false;
@@ -28591,7 +29075,21 @@ class TienLenGame {
       this.varkaSumSlashTurn = false;
       activeVarkaSumSlash = false;
       this.ayatoCloneReady = false;
+      this.danicaResonanceTurn = false;
+      activeDanicaResonance = false;
       this.renderRoundSkillStatusBar();
+    }
+    if (
+      this.anastasyaFreezeOwnerId !== null &&
+      player.id !== this.anastasyaFreezeOwnerId &&
+      !player.passed
+    ) {
+      if (!this.anastasyaNextRoundSkipSeatIds) this.anastasyaNextRoundSkipSeatIds = new Set();
+      this.anastasyaNextRoundSkipSeatIds.add(player.id);
+      this.addLog(
+        `❄️ <strong>[Sắc Lệnh Băng Phong]</strong> <strong>${player.name}</strong> bấm Bỏ Lượt nên bị đóng băng — sẽ mất 1 lượt đầu ở vòng kế tiếp!`,
+        'log-chop'
+      );
     }
     if (player.passed) {
       player.declinedFourPairsCut = true;
@@ -28785,10 +29283,27 @@ class TienLenGame {
     this.naviaFlushStraightTurn = false;
     activeNaviaFlushStraight = false;
     this.naviaLockedTargetId = null;
+    this.danicaResonanceTurn = false;
+    this.anastasyaFrozenCardIds = new Set();
+    this.anastasyaFreezeOwnerId = null;
+    this.anastasyaNextRoundSkipSeatIds = new Set();
+    this.anastasyaSilenceOwnerId = null;
+    this.anastasyaSilenceRoundsLeft = 0;
     this.naviaLockedCardIds = new Set();
     activeNaviaLockedCardIds = this.naviaLockedCardIds;
     this.zhongliPetrifiedCardIds = new Set();
     activeZhongliPetrifiedCardIds = this.zhongliPetrifiedCardIds;
+    this.danicaResonanceTurn = false;
+    activeDanicaResonance = false;
+    this.anastasyaFrozenCardIds = new Set();
+    activeAnastasyaFrozenCardIds = this.anastasyaFrozenCardIds;
+    this.anastasyaFreezeOwnerId = null;
+    if (this.anastasyaSilenceRoundsLeft > 0) {
+      this.anastasyaSilenceRoundsLeft = Math.max(0, this.anastasyaSilenceRoundsLeft - 1);
+      if (this.anastasyaSilenceRoundsLeft === 0) {
+        this.anastasyaSilenceOwnerId = null;
+      }
+    }
     this.shenheSingleOnlyRound = false;
     activeShenheSingleOnly = false;
     this.ganyuGapStraightTurn = false;
@@ -32012,8 +32527,7 @@ class TienLenGame {
       humanActiveCharId === 'sandrone' && !human.skillUsed && human.hand.filter((c) => c.rankIndex <= 11).length >= 3;
     const isSingleCardSkillTargeting =
       !human.skillUsed &&
-      ((humanActiveCharId === 'mitya' && this.findMityaTripleAndJunk(human.hand)) ||
-        (humanActiveCharId === 'shenhe' && this.lastWinnerId === human.id) ||
+      ((humanActiveCharId === 'shenhe' && this.lastWinnerId === human.id) ||
         humanActiveCharId === 'linnea' ||
         humanActiveCharId === 'nefer');
     if (!this.currentCombo || isChioriManualTargeting || isSandroneManualTargeting || isSingleCardSkillTargeting) {
@@ -32326,8 +32840,10 @@ class TienLenGame {
             } else {
               this.elCharSkillLabel.textContent = `⚙️ Chọn 3 Lá (${selectedCards.length}/3) ➔ Ghép Sảnh [Q]`;
             }
+          } else if (charId === 'mitya' && !human.skillUsed) {
+            this.elCharSkillLabel.textContent = `🧬 Đúc Tứ Quý [Q]`;
           } else if (
-            ['mitya', 'shenhe', 'linnea', 'nefer'].includes(charId) &&
+            ['shenhe', 'linnea', 'nefer'].includes(charId) &&
             !human.skillUsed
           ) {
             const oneCard = selectedCards.length === 1 ? selectedCards[0] : null;
@@ -32347,6 +32863,26 @@ class TienLenGame {
           skillCheck.ok ? ' (Nhấn phím Q để tung Chiêu Nộ!)' : ` (${skillCheck.reason})`
         }`;
       }
+      if (this.btnCharSkill2) {
+        if (hasChar && skill && skill.dualForms) {
+          const skill2Check = this.canUseCharacterSkill(human, null, 2);
+          this.btnCharSkill2.classList.remove('hidden');
+          if (this.elCharSkill2Label) {
+            this.elCharSkill2Label.textContent = human.skillUsed
+              ? `${skill.form2Icon} Đã dùng Nộ`
+              : `${skill.form2Icon} ${skill.form2Name} [E]`;
+          }
+          this.btnCharSkill2.disabled = !skill2Check.ok;
+          this.btnCharSkill2.classList.toggle('skill-ready', !!skill2Check.ok);
+          this.btnCharSkill2.classList.toggle('skill-used', !!human.skillUsed);
+          this.btnCharSkill2.title = `${skill.form2Icon} ${skill.charName} — ${skill.form2Name} [E]: ${skill.form2ShortDesc}${
+            skill2Check.ok ? ' (Nhấn phím E để tung Dạng 2!)' : ` (${skill2Check.reason})`
+          }`;
+        } else {
+          this.btnCharSkill2.classList.add('hidden');
+          this.btnCharSkill2.disabled = true;
+        }
+      }
     }
 
     const chioriTargetPlan =
@@ -32365,7 +32901,7 @@ class TienLenGame {
     const isSingleSkillReadyOnCard =
       !human.skillUsed &&
       selectedCards.length === 1 &&
-      ['mitya', 'shenhe', 'linnea', 'nefer'].includes(singleTargetCharId) &&
+      ['shenhe', 'linnea', 'nefer'].includes(singleTargetCharId) &&
       this.canUseCharacterSkill(human).ok;
 
     if (selectedCards.length === 0) {
@@ -32921,11 +33457,26 @@ class TienLenGame {
     this.updateBetBadges();
     this.tighnariBonusByPlayer = {};
 
+    if (
+      this.isVipTutorialRewardAccount(this.currentAccountUsername) &&
+      ((Number(this.savedCoins) || 0) < 200000 || this.unlockedBursts.size < (typeof GENSHIN_BURSTS !== 'undefined' ? GENSHIN_BURSTS.length : 69))
+    ) {
+      this.grantVipTutorialCompletionReward();
+    }
+
     if (bannerText) {
       banner.textContent = bannerText;
       banner.classList.remove('hidden');
     } else {
       banner.classList.add('hidden');
+    }
+
+    if (!this.tutorialCompleted) {
+      if (this.tutorialStep === 5) {
+        this.advanceTutorialStep(6);
+      } else if (this.tutorialStep === 1) {
+        this.advanceTutorialStep(2);
+      }
     }
 
     const sortedPlayers = this.players
@@ -32979,14 +33530,6 @@ class TienLenGame {
     this.resetSummaryBotPrompt();
     this.renderSummaryReadyStateUI();
     this.modalSummary.classList.remove('hidden');
-
-    if (!this.tutorialCompleted) {
-      if (this.tutorialStep === 1) {
-        this.advanceTutorialStep(2);
-      } else if (this.tutorialStep === 5) {
-        this.advanceTutorialStep(6);
-      }
-    }
   }
 
   // ============================================================================
@@ -33839,10 +34382,13 @@ class TienLenGame {
   }
 
   advanceTutorialStep(nextStep) {
-    if (this.tutorialCompleted) return;
+    if (this.tutorialCompleted && this.tutorialStep >= 7) return;
     this.tutorialStep = nextStep;
-    if (nextStep >= 6) {
+    if (nextStep >= 7) {
       this.tutorialCompleted = true;
+    }
+    if (nextStep >= 6) {
+      this.grantVipTutorialCompletionReward();
     }
 
     if (nextStep === 3) {
@@ -34045,22 +34591,29 @@ class TienLenGame {
   }
 
   onCloseRulesModalCompleteTutorial() {
-    if (this.tutorialCompleted) return;
+    if (this.tutorialCompleted && this.tutorialStep >= 7) return;
     if (this.tutorialStep >= 6) {
       this.tutorialCompleted = true;
       this.tutorialStep = 7;
       this.hideTravelerGuide();
       this.hideBurstEffectBanner();
+
+      // Kiểm tra đặc quyền VIP cho 3 tài khoản của Thắng
+      const isVipReward = this.grantVipTutorialCompletionReward();
+      if (!isVipReward) {
+        // Người chơi thông thường: chỉ nhận thông báo tốt nghiệp bình thường
+        this.showComboBanner('🎉 HOÀN THÀNH HƯỚNG DẪN TÂN THỦ! CHÚC BẠN CHƠI VUI VẺ!');
+        this.addLog(
+          '🌟 <strong>[Hoàn Thành Hướng Dẫn Tân Thủ]</strong> Bạn đã tốt nghiệp khóa huấn luyện của <strong>Nhà Lữ Hành</strong>! Giờ bạn có thể tự do đấu với Bot hoặc chơi Online cùng bạn bè.',
+          'log-win'
+        );
+      }
+
       this.saveShopProfile();
       if (this.modalSummary) this.modalSummary.classList.add('hidden');
       this.inInitialLobby = true;
       if (this.modalWifi) this.modalWifi.classList.remove('hidden');
       this.renderLobbyModal();
-      this.showComboBanner('🎉 HOÀN THÀNH HƯỚNG DẪN TÂN THỦ! CHÚC BẠN CHƠI VUI VẺ!');
-      this.addLog(
-        '🌟 <strong>[Hoàn Thành Hướng Dẫn Tân Thủ]</strong> Bạn đã tốt nghiệp khóa huấn luyện của <strong>Nhà Lữ Hành</strong>! Giờ bạn có thể tự do đấu với Bot hoặc chơi Online cùng bạn bè.',
-        'log-win'
-      );
     }
   }
 
@@ -34666,7 +35219,7 @@ if ('serviceWorker' in navigator) {
     });
     window.addEventListener('load', () => {
       navigator.serviceWorker
-        .register('sw.js?v=215', { updateViaCache: 'none' })
+        .register('sw.js?v=226', { updateViaCache: 'none' })
         .then((reg) => {
           reg.update().catch(() => {});
         })

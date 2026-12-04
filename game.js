@@ -266,8 +266,8 @@ const GENSHIN_FANART_ROSTER = [
   { id: 'mitya', name: 'Mitya (Học Giả Nguyên Lý Biến Đổi)', desc: '[Huyền Thoại] Học giả Snezhnaya phân tích Nguyên Lý Biến Đổi: Khi đang có Sám Cô trên tay, biến 1 lá bài rác thành Tứ Quý và kích hoạt Tinh Siêu Dẫn (×10 cược).', avatarPrice: 88000, skinPrice: 135000, crest: '🧬' },
   { id: 'lyney', name: 'Lyney (Đại Ảo Thuật Gia Fontaine)', desc: '[Huyền Thoại] Đại ảo thuật gia Đại Viện Opera Epiclese tung Ảo Thuật Thùng Năm Lá: Ghép 5 lá bài bất kỳ đồng chất (Thùng 5 lá dưới Heo) đè được bất cứ bộ bài thường nào trên bàn trừ Heo (2).', avatarPrice: 88000, skinPrice: 135000, crest: '🎩' },
   { id: 'chiori', name: 'Chiori (Nhà Thiết Kế Chioriya)', desc: '[Huyền Thoại] Chủ tiệm Chioriya Boutique vung Song Đao: Chọn 6 lá gồm 2 bộ Sảnh 3 lá riêng biệt (VD: 3-4-5 và 6-7-8), cắt ghép Sảnh lớn nhập vào Sảnh nhỏ thành 3 Đôi Thông!', avatarPrice: 88000, skinPrice: 135000, crest: '✂️' },
-  { id: 'anastasya', name: 'Anastasya (Băng Thần Tsaritsa)', desc: '[Thần Thoại] Nữ Hoàng Băng Giá Snezhnaya sở hữu 2 Dạng Kỹ Năng: Dạng 1 [Q] Sắc Lệnh Băng Phong đóng băng lá cao nhất & phạt mất lượt vòng sau nếu bỏ lượt; Dạng 2 [E] Tuyệt Đối Tĩnh Lặng khóa cứng Chiêu Nộ [Q] cả bàn 2 vòng & cường hóa +1 bậc 2 lá bài!', avatarPrice: 98000, skinPrice: 150000, crest: '❄️' },
-  { id: 'danica', name: 'Danica (Nữ Hầu Lôi Xiềng)', desc: '[Huyền Thoại] Nữ hầu chiến đấu Hệ Lôi vùng Snezhnaya kích hoạt Ấn Ký Cộng Hưởng: Trong lượt này được phép đánh 1 bộ bài cùng loại có bậc số BẰNG hoặc THẤP HƠN ĐÚNG 1 BẬC để đè ngược bộ bài trên bàn!', avatarPrice: 88000, skinPrice: 135000, crest: '⚡' },
+  { id: 'anastasya', name: 'Anastasya (Băng Thần Tsaritsa)', desc: '[Thần Thoại] Nữ Hoàng Băng Giá Snezhnaya sở hữu 2 Dạng Kỹ Năng: Dạng 1 [Q] Sắc Lệnh Băng Phong đóng băng lá cao nhất & phạt mất lượt vòng sau nếu bỏ lượt; Dạng 2 [E] Tuyệt Đối Tĩnh Lặng khóa cứng Chiêu Nộ [Q] cả bàn 2 vòng & cường hóa +1 bậc 2 lá bài! Kích hoạt Tinh Siêu Dẫn (×10 cược) với hệ Lôi.', avatarPrice: 98000, skinPrice: 150000, crest: '❄️' },
+  { id: 'danica', name: 'Danica (Nữ Hầu Lôi Xiềng)', desc: '[Huyền Thoại] Nữ hầu chiến đấu Hệ Lôi vùng Snezhnaya kích hoạt Ấn Ký Cộng Hưởng: Trong lượt này được phép đánh 1 bộ bài cùng loại có bậc số BẰNG hoặc THẤP HƠN ĐÚNG 1 BẬC để đè ngược bộ bài trên bàn! Kích hoạt Tinh Siêu Dẫn (×10 cược) với hệ Băng.', avatarPrice: 88000, skinPrice: 135000, crest: '⚡' },
 ];
 
 const ANIME_CARD_SKINS = [
@@ -2035,14 +2035,14 @@ const CHARACTER_SKILLS = {
     form2Icon: '🧊',
     form2Name: 'Dạng 2: Tuyệt Đối Tĩnh Lặng',
     form2ShortDesc: 'Đóng băng khóa cứng kỹ năng [Q] của TẤT CẢ đối thủ trong 2 vòng; nếu còn đối thủ chưa dùng skill, cộng ngay +1 bậc cho 2 lá bài ngẫu nhiên trên tay Anastasya!',
-    shortDesc: '2 Dạng Kỹ Năng (chung 1 lần dùng/ván): [Q] Dạng 1 Sắc Lệnh Băng Phong — Đóng băng lá cao nhất trên tay mọi đối thủ trong vòng này & ai Bỏ Lượt bị mất 1 lượt đầu vòng sau | [E] Dạng 2 Tuyệt Đối Tĩnh Lặng — Khóa cứng Chiêu Nộ [Q] cả bàn 2 vòng & +1 bậc cho 2 lá bài nếu còn đối thủ chưa dùng skill!',
+    shortDesc: '2 Dạng Kỹ Năng (chung 1 lần dùng/ván): [Q] Dạng 1 Sắc Lệnh Băng Phong — Đóng băng lá cao nhất trên tay mọi đối thủ trong vòng này & ai Bỏ Lượt bị mất 1 lượt đầu vòng sau | [E] Dạng 2 Tuyệt Đối Tĩnh Lặng — Khóa cứng Chiêu Nộ [Q] cả bàn 2 vòng & +1 bậc cho 2 lá bài nếu còn đối thủ chưa dùng skill! (Kích hoạt Tinh Siêu Dẫn ×10 cược với hệ Lôi)',
   },
   danica: {
     id: 'danica',
     charName: 'Danica',
     icon: '⚡',
     name: 'Ấn Ký Cộng Hưởng',
-    shortDesc: 'Trong lượt này: Cho phép Danica đánh 1 bộ bài cùng loại (Lẻ, Đôi, Sám Cô, Sảnh) có bậc số BẰNG hoặc THẤP HƠN ĐÚNG 1 BẬC để đè ngược bộ bài thường (dưới Heo) trên bàn!',
+    shortDesc: 'Trong lượt này: Cho phép Danica đánh 1 bộ bài cùng loại (Lẻ, Đôi, Sám Cô, Sảnh) có bậc số BẰNG hoặc THẤP HƠN ĐÚNG 1 BẬC để đè ngược bộ bài thường (dưới Heo) trên bàn! (Kích hoạt Tinh Siêu Dẫn ×10 cược với hệ Băng)',
   },
 };
 
@@ -16971,12 +16971,12 @@ class TienLenGame {
     }
 
     // 3. Phản Ứng Tinh (×10 cược): CHỈ khi người đánh đè (attackerCharId) có khả năng tự kích hoạt / gây ST Phản Ứng Tinh trong bộ kỹ năng:
-    // - Sandrone, Odette, Wriothesley, Qiqi kích hoạt phản ứng lên bài hệ Lôi (electro) -> Tinh Siêu Dẫn (×10 cược)
-    // - Mitya, Cyno, Yae Miko kích hoạt phản ứng lên bài hệ Băng (cryo) -> Tinh Siêu Dẫn (×10 cược)
+    // - Anastasya (Băng Thần), Sandrone, Odette, Wriothesley, Qiqi kích hoạt phản ứng lên bài hệ Lôi (electro) -> Tinh Siêu Dẫn (×10 cược)
+    // - Danica, Mitya, Cyno, Yae Miko kích hoạt phản ứng lên bài hệ Băng (cryo) -> Tinh Siêu Dẫn (×10 cược)
     // - Vesna kích hoạt phản ứng lên bài hệ Băng (cryo) -> Tinh Khuếch Tán (×10 cược)
     // (Beidou, Diona chỉ buff hỗ trợ không tự chuyển hóa ST Tinh Siêu Dẫn; Yumemizuki Mizuki chỉ cường hóa Khuếch Tán thường)
-    const ASTRAL_SUPERCONDUCT_CRYO_CHARS = new Set(['sandrone', 'odette', 'wriothesley', 'qiqi']);
-    const ASTRAL_SUPERCONDUCT_ELECTRO_CHARS = new Set(['mitya', 'cyno', 'yaemiko']);
+    const ASTRAL_SUPERCONDUCT_CRYO_CHARS = new Set(['anastasya', 'sandrone', 'odette', 'wriothesley', 'qiqi']);
+    const ASTRAL_SUPERCONDUCT_ELECTRO_CHARS = new Set(['danica', 'mitya', 'cyno', 'yaemiko']);
     const isAstralSuperconduct =
       (ASTRAL_SUPERCONDUCT_CRYO_CHARS.has(attackerCharId) && defenderElem === 'electro') ||
       (ASTRAL_SUPERCONDUCT_ELECTRO_CHARS.has(attackerCharId) && defenderElem === 'cryo');

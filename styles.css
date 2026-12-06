@@ -9603,6 +9603,160 @@ a:focus-visible,
   padding: 0 5px !important;
 }
 
+/* ============================================================================
+   INNER MODALS & POPUPS GLOSSY 3D GAME OVERHAUL (v228 — Matches frame_03 & 04)
+   Applies consistently to Mode Setup, Gacha, Inventory, Quests, Friends,
+   Rules, Pause, Topup, Giftcode, Account, Summary & Skill Inspect Modals
+   ============================================================================ */
+
+.modal-card:not(.app-lobby-screen) {
+  background: linear-gradient(180deg, #1d2d4e 0%, #131e36 55%, #0e1629 100%) !important;
+  border: 2.5px solid rgba(255, 255, 255, 0.65) !important;
+  border-radius: 22px !important;
+  box-shadow:
+    0 0 0 7px rgba(255, 255, 255, 0.16),
+    0 26px 64px rgba(0, 0, 0, 0.78),
+    inset 0 2px 0 rgba(255, 255, 255, 0.35) !important;
+}
+
+.modal-card:not(.app-lobby-screen) .modal-header {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0.03) 100%) !important;
+  border-bottom: 1.5px solid rgba(255, 255, 255, 0.22) !important;
+  padding: 14px 18px !important;
+}
+
+.modal-card:not(.app-lobby-screen) .modal-header h2 {
+  color: #fef08a !important;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.65);
+  letter-spacing: 0.5px;
+}
+
+/* Warm Cream Active Tabs (like "CHẶT" tab in frame_03.jpg) */
+.modal-card:not(.app-lobby-screen) .shop-tab-btn,
+.modal-card:not(.app-lobby-screen) .inv-tab-btn,
+.modal-card:not(.app-lobby-screen) .friends-tab-btn,
+.modal-card:not(.app-lobby-screen) .account-tab-btn,
+.modal-card:not(.app-lobby-screen) .bet-tier-btn,
+.modal-card:not(.app-lobby-screen) .seat-count-btn,
+.modal-card:not(.app-lobby-screen) .arena-pill {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.18) 0%, rgba(255, 255, 255, 0.08) 100%) !important;
+  border: 1.5px solid rgba(255, 255, 255, 0.32) !important;
+  border-bottom: 3px solid rgba(15, 23, 42, 0.55) !important;
+  border-radius: 12px !important;
+  color: #f8fafc !important;
+  font-weight: 800 !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28) !important;
+  transition: transform 0.12s ease, filter 0.15s ease;
+}
+
+.modal-card:not(.app-lobby-screen) .shop-tab-btn.active,
+.modal-card:not(.app-lobby-screen) .inv-tab-btn.active,
+.modal-card:not(.app-lobby-screen) .friends-tab-btn.active,
+.modal-card:not(.app-lobby-screen) .account-tab-btn.active,
+.modal-card:not(.app-lobby-screen) .bet-tier-btn.active,
+.modal-card:not(.app-lobby-screen) .seat-count-btn.active,
+.modal-card:not(.app-lobby-screen) .arena-pill.active {
+  background: linear-gradient(180deg, #fef3c7 0%, #f5d08a 100%) !important;
+  border-color: #ffffff !important;
+  border-bottom: 3px solid #b45309 !important;
+  color: #451a03 !important;
+  text-shadow: none !important;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.8),
+    0 4px 12px rgba(245, 158, 11, 0.35) !important;
+}
+
+/* Glossy 3D Pill Action Buttons inside Modals (like frame_04.jpg Menu) */
+.modal-card:not(.app-lobby-screen) .primary-btn,
+.modal-card:not(.app-lobby-screen) .pause-resume-hero-btn,
+.modal-card:not(.app-lobby-screen) .mp-open-create-btn,
+.account-banner-cta {
+  background: linear-gradient(180deg, #4ade80 0%, #16a34a 58%, #15803d 100%) !important;
+  border: 1.5px solid #bbf7d0 !important;
+  border-bottom: 3.5px solid #14532d !important;
+  border-radius: 999px !important;
+  color: #ffffff !important;
+  font-weight: 900 !important;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.48),
+    0 5px 14px rgba(22, 163, 74, 0.38) !important;
+}
+
+.modal-card:not(.app-lobby-screen) .wifi-btn {
+  background: linear-gradient(180deg, #38bdf8 0%, #0284c7 58%, #0369a1 100%) !important;
+  border: 1.5px solid #bae6fd !important;
+  border-bottom: 3.5px solid #0c4a6e !important;
+  border-radius: 999px !important;
+  color: #ffffff !important;
+  font-weight: 900 !important;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.45),
+    0 5px 14px rgba(2, 132, 199, 0.38) !important;
+}
+
+.modal-card:not(.app-lobby-screen) .shop-btn,
+.modal-card:not(.app-lobby-screen) .gacha-pull-btn,
+.modal-card:not(.app-lobby-screen) .gacha-btn-10 {
+  border-radius: 999px !important;
+  border-width: 1.5px !important;
+  border-bottom-width: 3.5px !important;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.45),
+    0 5px 14px rgba(0, 0, 0, 0.38) !important;
+}
+
+.modal-card:not(.app-lobby-screen) .pause-grid-btn,
+.modal-card:not(.app-lobby-screen) .pause-action-btn,
+.lobby-subdrawer .app-dock-btn {
+  background: linear-gradient(180deg, #9333ea 0%, #6b21a8 100%) !important;
+  border: 1.5px solid rgba(255, 255, 255, 0.58) !important;
+  border-bottom: 3px solid #4c1d95 !important;
+  border-radius: 999px !important;
+  color: #ffffff !important;
+  font-weight: 800 !important;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.4),
+    0 4px 10px rgba(0, 0, 0, 0.35) !important;
+}
+
+/* Inner Cards, Quest Rows, Room Rows & Inputs */
+.modal-card:not(.app-lobby-screen) .shop-item-card,
+.modal-card:not(.app-lobby-screen) .quest-item-card,
+.modal-card:not(.app-lobby-screen) .mp-room-row,
+.modal-card:not(.app-lobby-screen) .rules-section,
+.modal-card:not(.app-lobby-screen) .lobby-seat-card {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border: 1.5px solid rgba(255, 255, 255, 0.22) !important;
+  border-radius: 14px !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12) !important;
+}
+
+.modal-card:not(.app-lobby-screen) .shop-item-card:hover,
+.modal-card:not(.app-lobby-screen) .mp-room-row:hover {
+  border-color: #fde047 !important;
+  background: rgba(255, 255, 255, 0.13) !important;
+}
+
+.modal-card:not(.app-lobby-screen) input[type="text"],
+.modal-card:not(.app-lobby-screen) input[type="password"],
+.modal-card:not(.app-lobby-screen) input[type="number"],
+.modal-card:not(.app-lobby-screen) select {
+  background: rgba(15, 23, 42, 0.62) !important;
+  border: 1.5px solid rgba(255, 255, 255, 0.32) !important;
+  border-radius: 12px !important;
+  color: #ffffff !important;
+}
+
+/* Subdrawer Floating Menu Polish */
+.lobby-subdrawer {
+  background: linear-gradient(180deg, rgba(29, 45, 78, 0.96) 0%, rgba(15, 23, 42, 0.98) 100%) !important;
+  border: 2px solid rgba(255, 255, 255, 0.58) !important;
+  border-radius: 18px !important;
+  box-shadow: 0 0 0 5px rgba(255, 255, 255, 0.12), 0 16px 36px rgba(0, 0, 0, 0.65) !important;
+}
+
 
 
 

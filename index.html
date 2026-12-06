@@ -97,7 +97,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Chakra+Petch:wght@600;700&display=swap" />
-  <link rel="stylesheet" href="styles.css?v=226" />
+  <link rel="stylesheet" href="styles.css?v=227" />
   <!-- PeerJS hỗ trợ kết nối P2P dự phòng xuyên tường lửa WiFi -->
   <script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js" defer></script>
   <script>
@@ -439,7 +439,7 @@
             <button class="fb-circle-btn" id="btn-lobby-top-fullscreen" onclick="window.tienLenGame.toggleFullscreen()" title="Toàn Màn Hình" aria-label="Toàn Màn Hình">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg>
             </button>
-            <button class="fb-circle-btn" id="btn-lobby-toggle-settings" onclick="document.getElementById('lobby-drawer-rewards').classList.add('hidden');document.getElementById('lobby-drawer-settings').classList.toggle('hidden');" title="Menu Cài Đặt, Sân Đấu, Nhạc Nền &amp; Tải App" aria-label="Menu Cài Đặt">
+            <button class="fb-circle-btn" id="btn-lobby-toggle-settings" onclick="document.getElementById('lobby-drawer-settings').classList.toggle('hidden');" title="Menu Cài Đặt, Sân Đấu, Nhạc Nền &amp; Tải App" aria-label="Menu Cài Đặt">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
             </button>
           </div>
@@ -488,25 +488,6 @@
           </div>
         </div>
 
-        <!-- NGĂN KÉO PHỤ: QUÀ & NHẬN XU (BẤM NÚT TRÒN GÓC DƯỚI PHẢI ĐỂ MỞ) -->
-        <div class="lobby-subdrawer hidden" id="lobby-drawer-rewards">
-          <button class="app-dock-btn dock-ad" id="btn-lobby-watch-ad" title="Bấm nhận ngay +1,600 Xu &amp; xem Video!">
-            <span class="dock-label">Xem QC (+1,600 Xu)</span>
-          </button>
-          <a class="app-dock-btn dock-ad sponsor-2roll-direct-link" id="btn-lobby-sponsor-2roll" href="https://uplcm.com/4/12175425" target="_blank" rel="noopener noreferrer" onclick="return window.tienLenGame.onClickDirectSponsor2Roll(event)" style="text-decoration:none;">
-            <span class="dock-label">Mở Web (+3,200 Xu)</span>
-          </a>
-          <button class="app-dock-btn dock-ad" id="btn-lobby-shopee-merch" onclick="window.tienLenGame.openShopeeMerchShelfModal()">
-            <span class="dock-label">Phụ Kiện 14K (+1,600)</span>
-          </button>
-          <button class="app-dock-btn dock-ad" id="btn-lobby-giftcode" onclick="window.tienLenGame.openGiftcodeModal()">
-            <span class="dock-label">Giftcode (+3,200)</span>
-          </button>
-          <button class="app-dock-btn dock-ad" id="btn-lobby-topup" onclick="window.tienLenGame.openTopupModal()">
-            <span class="dock-label">Ủng Hộ / Vé Roll</span>
-          </button>
-        </div>
-
         <!-- NGĂN KÉO PHỤ: MENU CÀI ĐẶT, SÂN ĐẤU & TẢI APP (BẤM NÚT ☰ GÓC TRÊN PHẢI ĐỂ MỞ) -->
         <div class="lobby-subdrawer hidden" id="lobby-drawer-settings">
           <div class="arena-theme-pills" id="lobby-arena-theme-pills" title="Chọn Sân Đấu Anime">
@@ -553,11 +534,23 @@
           </div>
 
           <div class="fb-bottom-right">
-            <button class="fb-circle-btn" id="btn-lobby-toggle-rewards" onclick="document.getElementById('lobby-drawer-settings').classList.add('hidden');document.getElementById('lobby-drawer-rewards').classList.toggle('hidden');" title="Quà &amp; Nhận Xu Miễn Phí (Xem QC, Giftcode, Mở Web)" aria-label="Quà và Nhận Xu">
+            <button class="fb-circle-btn" id="btn-lobby-watch-ad" title="Xem QC nhận ngay +1,600 Xu" aria-label="Xem QC nhận 1,600 Xu">
               <svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><polygon points="8 5 20 12 8 19 8 5"/></svg>
+              <span class="fb-circle-badge fb-badge-gold">+1.6k</span>
             </button>
-            <button class="fb-circle-btn" id="btn-lobby-topup-circle" onclick="window.tienLenGame.openTopupModal()" title="Ủng Hộ Server &amp; Nhận Vé Cầu Nguyện" aria-label="Ủng Hộ">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+            <a class="fb-circle-btn sponsor-2roll-direct-link" id="btn-lobby-sponsor-2roll" href="https://uplcm.com/4/12175425" target="_blank" rel="noopener noreferrer" onclick="return window.tienLenGame.onClickDirectSponsor2Roll(event)" title="Mở Web Nhà Tài Trợ nhận ngay +3,200 Xu" aria-label="Mở Web nhận 3,200 Xu" style="text-decoration:none;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              <span class="fb-circle-badge fb-badge-gold">+3.2k</span>
+            </a>
+            <button class="fb-circle-btn" id="btn-lobby-shopee-merch" onclick="window.tienLenGame.openShopeeMerchShelfModal()" title="Phụ Kiện Genshin 14K — Xem nhận +1,600 Xu" aria-label="Phụ Kiện 14K">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            </button>
+            <button class="fb-circle-btn" id="btn-lobby-giftcode" onclick="window.tienLenGame.openGiftcodeModal()" title="Giftcode nhận +3,200 Xu" aria-label="Giftcode">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2"/><path d="M13 17v2"/><path d="M13 11v2"/></svg>
+            </button>
+            <button class="fb-circle-btn fb-circle-topup" id="btn-lobby-topup" onclick="window.tienLenGame.openTopupModal()" title="Nạp Tiền / Ủng Hộ Server &amp; Nhận Vé Roll (x2 Lần Đầu)" aria-label="Nạp Tiền">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/><path d="M16 14h2"/></svg>
+              <span class="fb-circle-badge fb-badge-green">Nạp</span>
             </button>
           </div>
         </div>

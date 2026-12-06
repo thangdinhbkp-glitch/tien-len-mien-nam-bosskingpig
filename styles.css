@@ -9187,6 +9187,157 @@ a:focus-visible,
   }
 }
 
+/* ============================================================================
+   EXACT FACEBOOK TIEN LEN FORMAT OVERRIDE (v225)
+   Full-bleed Wood+Oval Table (no black top bar), Vertical Poster Mode Cards
+   ============================================================================ */
+
+/* 1. In-Game: Transparent Floating Corner HUD directly over Wood Floor */
+.app-container {
+  position: relative;
+}
+
+.top-bar {
+  position: fixed !important;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: auto !important;
+  background: transparent !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border-bottom: none !important;
+  box-shadow: none !important;
+  padding: max(8px, env(safe-area-inset-top, 0px)) max(14px, env(safe-area-inset-right, 0px)) 4px max(14px, env(safe-area-inset-left, 0px)) !important;
+  pointer-events: none;
+  z-index: 150;
+}
+
+.top-bar .brand,
+.top-bar #first-turn-badge,
+.top-bar #btn-top-skip-burst,
+.top-bar #btn-top-fullscreen {
+  display: none !important;
+}
+
+.top-bar .top-controls {
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  pointer-events: none;
+}
+
+.top-bar .top-controls > * {
+  pointer-events: auto;
+}
+
+.top-bar #current-bet-badge {
+  background: rgba(0, 0, 0, 0.36) !important;
+  border: 1px solid rgba(255, 255, 255, 0.22) !important;
+  color: #fef3c7 !important;
+  font-size: 11.5px !important;
+  padding: 4px 10px !important;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.7);
+}
+
+.top-bar #btn-top-friends,
+.top-bar #btn-pause-game,
+.top-bar #btn-hud-leave-room,
+.top-bar #btn-show-summary {
+  background: linear-gradient(180deg, #9333ea 0%, #6b21a8 100%) !important;
+  border: 1.5px solid rgba(255, 255, 255, 0.65) !important;
+  border-bottom: 3px solid #4c1d95 !important;
+  border-radius: 999px !important;
+  color: #ffffff !important;
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.4), 0 4px 10px rgba(0, 0, 0, 0.45) !important;
+  padding: 5px 12px !important;
+  font-size: 11.5px !important;
+}
+
+.top-bar #btn-hud-leave-room {
+  background: linear-gradient(180deg, #ef4444 0%, #b91c1c 100%) !important;
+  border-bottom-color: #7f1d1d !important;
+}
+
+.table-wrapper {
+  height: 100dvh !important;
+  padding: 38px 18px 10px !important;
+}
+
+@media (max-width: 900px), (max-height: 600px) {
+  .table-wrapper {
+    padding: 34px 8px 6px !important;
+  }
+}
+
+/* 2. Lobby: Clean Top Capsule + Tall Vertical Mode Cards (like frame_01.jpg) */
+.app-lobby-topbar .lobby-brand-title {
+  display: none !important;
+}
+
+.app-lobby-main {
+  justify-content: center !important;
+}
+
+.app-center-hero-modes {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 260px)) !important;
+  justify-content: center !important;
+  gap: 18px !important;
+}
+
+.mode-select-card.hero-big-mode-card {
+  min-height: 240px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: flex-end !important;
+  align-items: center !important;
+  text-align: center !important;
+  padding: 16px 14px !important;
+}
+
+.mode-select-card.hero-big-mode-card .mode-card-badge,
+.mode-select-card.hero-big-mode-card .hero-mode-sub,
+.mode-select-card.hero-big-mode-card .hero-mode-cta-pill {
+  display: none !important;
+}
+
+.mode-select-card.hero-big-mode-card .hero-mode-bg {
+  opacity: 0.72 !important;
+  mix-blend-mode: normal !important;
+  mask-image: linear-gradient(180deg, rgba(0,0,0,1) 45%, rgba(0,0,0,0.08) 92%);
+  -webkit-mask-image: linear-gradient(180deg, rgba(0,0,0,1) 45%, rgba(0,0,0,0.08) 92%);
+}
+
+.mode-select-card.hero-big-mode-card .hero-mode-content {
+  position: relative;
+  z-index: 2;
+  flex-direction: column !important;
+  align-items: center !important;
+  gap: 8px !important;
+  width: 100%;
+}
+
+.mode-select-card.hero-big-mode-card .hero-mode-title {
+  font-size: 21px !important;
+  letter-spacing: 0.4px;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.75) !important;
+}
+
+@media (max-width: 640px) {
+  .app-center-hero-modes {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+  }
+  .mode-select-card.hero-big-mode-card {
+    min-height: 170px !important;
+    padding: 12px 8px !important;
+  }
+  .mode-select-card.hero-big-mode-card .hero-mode-title {
+    font-size: 15px !important;
+  }
+}
+
 
 
 

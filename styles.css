@@ -8980,6 +8980,213 @@ a:focus-visible,
   padding: 9px 14px !important;
 }
 
+/* ============================================================================
+   REAL FACEBOOK TIEN LEN (VH MOBI / ZINGPLAY) GLOSSY 3D GAME LOOK (v224)
+   Bright Casual Game Lobby, Glossy 3D Pill/Circle Buttons, Red X Modal Close,
+   Square Gold-Framed Avatars & Warm Wood + Bright Emerald Oval Table
+   ============================================================================ */
+
+/* 1. Bright Scenic Casual Lobby Backdrop (Not Dark AI Dashboard) */
+.app-lobby-screen {
+  background:
+    radial-gradient(ellipse at 50% 15%, rgba(253, 224, 71, 0.22) 0%, transparent 55%),
+    linear-gradient(180deg, #1b5299 0%, #247ba0 42%, #185c58 78%, #102e2c 100%) !important;
+  border: 2.5px solid rgba(255, 255, 255, 0.65) !important;
+  border-radius: 22px !important;
+  box-shadow:
+    0 24px 64px rgba(0, 0, 0, 0.68),
+    inset 0 2px 0 rgba(255, 255, 255, 0.45) !important;
+}
+
+.app-lobby-topbar {
+  background: rgba(15, 23, 42, 0.34) !important;
+  border-bottom: 1.5px solid rgba(255, 255, 255, 0.24) !important;
+}
+
+.app-player-capsule {
+  background: rgba(255, 255, 255, 0.16) !important;
+  border: 1.5px solid rgba(255, 255, 255, 0.42) !important;
+  border-radius: 16px !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25) !important;
+}
+
+.app-player-avatar-btn {
+  border-radius: 10px !important;
+  border: 2px solid #fbbf24 !important;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.4) !important;
+}
+
+/* 2. Hero Mode Cards — Glossy Colored Cards with White Frame (like "Chơi nhanh" / "Chơi với bạn") */
+.mode-select-card.hero-big-mode-card {
+  border: 2.5px solid rgba(255, 255, 255, 0.88) !important;
+  border-radius: 18px !important;
+  box-shadow:
+    0 10px 24px rgba(0, 0, 0, 0.38),
+    inset 0 2px 0 rgba(255, 255, 255, 0.55) !important;
+}
+
+.mode-select-card.hero-big-mode-card.mode-bot-hero {
+  background: linear-gradient(180deg, #f59e0b 0%, #d97706 60%, #b45309 100%) !important;
+}
+
+.mode-select-card.hero-big-mode-card.mode-human-hero {
+  background: linear-gradient(180deg, #2563eb 0%, #1d4ed8 60%, #1e40af 100%) !important;
+}
+
+.mode-select-card.hero-big-mode-card .hero-mode-bg {
+  opacity: 0.36 !important;
+  mix-blend-mode: luminosity;
+}
+
+.mode-select-card.hero-big-mode-card .hero-mode-title {
+  color: #ffffff !important;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.55) !important;
+  font-size: 20px !important;
+  font-weight: 800 !important;
+}
+
+.mode-select-card.hero-big-mode-card .hero-mode-sub {
+  color: rgba(255, 255, 255, 0.92) !important;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4) !important;
+}
+
+.mode-select-card.hero-big-mode-card .hero-mode-cta-pill {
+  background: linear-gradient(180deg, #ffffff 0%, #f1f5f9 100%) !important;
+  color: #92400e !important;
+  border: none !important;
+  border-bottom: 3px solid #cbd5e1 !important;
+  font-weight: 900 !important;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.28) !important;
+}
+
+.mode-select-card.hero-big-mode-card .hero-mode-cta-pill.online-pill {
+  color: #1e3a8a !important;
+}
+
+/* 3. Glossy Purple/Accent Game Dock Buttons (like top-right & bottom bar in Facebook Tiến Lên) */
+.app-lobby-dock {
+  background: rgba(15, 23, 42, 0.42) !important;
+  border: 1.5px solid rgba(255, 255, 255, 0.3) !important;
+  border-radius: 18px !important;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.35) !important;
+}
+
+.app-lobby-dock .app-dock-btn {
+  background: linear-gradient(180deg, #9333ea 0%, #6b21a8 100%) !important;
+  border: 1.5px solid rgba(255, 255, 255, 0.55) !important;
+  border-bottom: 3px solid #4c1d95 !important;
+  border-radius: 999px !important;
+  color: #ffffff !important;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.45),
+    0 4px 10px rgba(0, 0, 0, 0.32) !important;
+  padding: 7px 14px !important;
+}
+
+.app-lobby-dock .app-dock-btn .game-svg-icon {
+  color: #ffffff !important;
+}
+
+.app-lobby-dock .app-dock-btn:hover {
+  filter: brightness(1.1);
+  transform: translateY(-2px);
+}
+
+.app-lobby-dock .app-dock-btn:active {
+  border-bottom-width: 1px !important;
+  transform: translateY(1px) !important;
+}
+
+.app-lobby-dock .app-dock-btn.dock-gacha {
+  background: linear-gradient(180deg, #ec4899 0%, #be185d 100%) !important;
+  border-bottom-color: #831843 !important;
+}
+
+.app-lobby-dock .app-dock-btn.dock-ad,
+.app-lobby-dock .app-dock-btn#btn-lobby-toggle-rewards {
+  background: linear-gradient(180deg, #f59e0b 0%, #d97706 100%) !important;
+  border-bottom-color: #92400e !important;
+}
+
+.app-lobby-dock .app-dock-btn.dock-quests {
+  background: linear-gradient(180deg, #10b981 0%, #047857 100%) !important;
+  border-bottom-color: #064e3b !important;
+}
+
+.app-lobby-dock .app-dock-btn.dock-logout {
+  background: linear-gradient(180deg, #ef4444 0%, #b91c1c 100%) !important;
+  border-bottom-color: #7f1d1d !important;
+}
+
+/* 4. Frosted Frame Modals + Red 3D X Close Button (like frame_03 & frame_04) */
+.modal-card:not(.app-lobby-screen) {
+  background: linear-gradient(180deg, #1b2436 0%, #111827 100%) !important;
+  border: 2.5px solid rgba(255, 255, 255, 0.52) !important;
+  border-radius: 20px !important;
+  box-shadow:
+    0 0 0 6px rgba(255, 255, 255, 0.14),
+    0 24px 60px rgba(0, 0, 0, 0.72) !important;
+}
+
+.close-modal-btn {
+  background: linear-gradient(180deg, #f87171 0%, #dc2626 55%, #991b1b 100%) !important;
+  border: 2px solid #ffffff !important;
+  border-radius: 999px !important;
+  color: #ffffff !important;
+  font-weight: 900 !important;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.45),
+    0 4px 10px rgba(0, 0, 0, 0.45) !important;
+}
+
+.close-modal-btn:hover {
+  filter: brightness(1.1);
+}
+
+/* 5. Warm Wood Table Floor + Bright Green Felt + Square Gold-Framed Seat Avatars */
+.table-wrapper {
+  background:
+    repeating-linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.16) 0px,
+      rgba(0, 0, 0, 0.16) 2px,
+      transparent 2px,
+      transparent 84px
+    ),
+    radial-gradient(ellipse at center, #784726 0%, #4e2b15 62%, #311a0b 100%) !important;
+}
+
+.casino-table {
+  border-radius: 150px !important;
+  background:
+    radial-gradient(ellipse at center, #22a858 0%, #147a3d 58%, #0a4d24 100%) !important;
+  border: 15px solid #442513 !important;
+  outline: 2px solid #221107 !important;
+}
+
+.casino-table .anime-arena-backdrop {
+  opacity: 0.16 !important;
+}
+
+.player-card-panel {
+  background: rgba(15, 23, 42, 0.58) !important;
+  border: 1.5px solid rgba(255, 255, 255, 0.25) !important;
+  border-radius: 14px !important;
+}
+
+.avatar-wrap .avatar {
+  border-radius: 10px !important;
+  border: 2px solid #fbbf24 !important;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.45) !important;
+}
+
+@media (max-width: 900px), (max-height: 600px) {
+  .casino-table {
+    border-radius: 76px !important;
+    border-width: 10px !important;
+  }
+}
+
 
 
 

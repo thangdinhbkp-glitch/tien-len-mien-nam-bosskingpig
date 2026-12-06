@@ -97,7 +97,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Chakra+Petch:wght@600;700&display=swap" />
-  <link rel="stylesheet" href="styles.css?v=228" />
+  <link rel="stylesheet" href="styles.css?v=229" />
   <!-- PeerJS hỗ trợ kết nối P2P dự phòng xuyên tường lửa WiFi -->
   <script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js" defer></script>
   <script>
@@ -835,12 +835,12 @@
       <div class="modal-card pause-modal-card">
         <div class="modal-header">
           <div>
-            <h2>⏸️ TẠM DỪNG VÁN ĐẤU • MENU TRONG TRẬN</h2>
+            <h2>TẠM DỪNG VÁN ĐẤU</h2>
             <p id="pause-match-status">Thời gian đếm ngược lượt đang tạm dừng trong chế độ Solo</p>
           </div>
           <div class="shop-header-right">
             <div class="shop-balance-pill">
-              Ví: 🪙 <strong id="pause-balance-display">20,000</strong> xu
+              Ví: <strong id="pause-balance-display">20,000</strong> xu
             </div>
             <button class="close-modal-btn" id="btn-close-pause" onclick="window.tienLenGame.closePauseModal()">✕</button>
           </div>
@@ -849,25 +849,25 @@
         <div class="modal-body pause-modal-body">
           <!-- Nút Tiếp Tục Lớn -->
           <button class="pause-resume-hero-btn" id="btn-pause-resume" onclick="window.tienLenGame.closePauseModal()">
-            ▶️ TIẾP TỤC VÁN ĐẤU
+            TIẾP TỤC VÁN ĐẤU
           </button>
 
           <!-- 3 Nút Chính Trong Menu Pause: Về Sảnh Chờ • Kho Đồ • Cầu Nguyện -->
           <div class="pause-primary-grid">
             <button class="pause-feature-card card-lobby" id="btn-wifi" title="Mở Sảnh Chờ để đổi Chế Độ (Đấu Bot / Đấu Người) hoặc Mức Cược">
-              <span class="pause-card-icon">🏠</span>
+              <span class="pause-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span>
               <span class="pause-card-title">Về Sảnh Chờ</span>
               <span class="pause-card-sub" id="wifi-status-label">Chọn Chế Độ / Đổi Cược</span>
             </button>
 
             <button class="pause-feature-card card-inventory" id="btn-pause-inventory" onclick="window.tienLenGame.openInventoryModal()" title="Mở Kho Đồ trang bị Nhân Vật 5★, Decor Bài 4★ &amp; Avatar 3★">
-              <span class="pause-card-icon">🎒</span>
+              <span class="pause-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></span>
               <span class="pause-card-title">Kho Đồ Trang Bị</span>
               <span class="pause-card-sub" id="pause-inv-summary">Đổi Nhân Vật 5★ • Bài • Avatar</span>
             </button>
 
             <button class="pause-feature-card card-gacha" id="btn-shop" title="Mở Sảnh Cầu Nguyện (Gacha Genshin) săn Kỹ Năng Nộ 5★">
-              <span class="pause-card-icon">🌠</span>
+              <span class="pause-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>
               <span class="pause-card-title">Sảnh Cầu Nguyện</span>
               <span class="pause-card-sub">Quay Gacha 5★ • 4★ • 3★</span>
             </button>

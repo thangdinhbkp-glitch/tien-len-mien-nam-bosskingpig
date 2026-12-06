@@ -97,7 +97,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Chakra+Petch:wght@600;700&display=swap" />
-  <link rel="stylesheet" href="styles.css?v=225" />
+  <link rel="stylesheet" href="styles.css?v=226" />
   <!-- PeerJS hỗ trợ kết nối P2P dự phòng xuyên tường lửa WiFi -->
   <script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js" defer></script>
   <script>
@@ -406,178 +406,160 @@
     <!-- MÀN HÌNH CHỜ GAME APP (2 NÚT LỚN NHẤT Ở GIỮA: CHƠI VỚI BOT & CHƠI VỚI NGƯỜI + THANH DOCK BÊN DƯỚI • KHÔNG CUỘN DỌC) -->
     <div class="modal-backdrop home-lobby-backdrop" id="wifi-modal">
       <div class="modal-card wifi-card home-lobby-card app-lobby-screen">
-        <!-- THANH TRÊN CÙNG (APP TOP HUD: HỒ SƠ NGƯỜI CHƠI + XU + CHỦ ĐỀ BÀN) -->
-        <div class="modal-header home-lobby-header app-lobby-topbar">
-          <div class="app-player-capsule">
-            <div class="app-player-avatar-btn" id="lobby-avatar-preview" onclick="window.tienLenGame.openInventoryModal('avatars')" title="Bấm để mở Kho Đồ đổi Avatar &amp; Trang Bị">
-              😎
-            </div>
-            <div class="app-player-name-wrap">
-              <label for="input-player-name">👤 Tên nhân vật:</label>
-              <input type="text" id="input-player-name" value="Nhà Lữ Hành" maxlength="18" placeholder="Nhập tên của bạn..." />
-            </div>
-            <div class="lobby-coin-pill" onclick="window.tienLenGame.openTopupModal()" title="Số dư Xu &amp; Vé Roll hiện tại của bạn — Bấm để mở Quầy Ủng Hộ Server &amp; Nhận Vé Roll (Tặng x2 Lần Đầu!)" style="cursor:pointer;">
-              🪙 <strong id="lobby-balance-display">20,000</strong> Xu • 💫 <strong id="lobby-wishes-display" style="color:#f472b6;">0</strong> Roll <span style="margin-left:5px;padding:1px 7px;border-radius:999px;background:linear-gradient(135deg,#059669,#10b981);border:1px solid #6ee7b7;color:#fff;font-size:11px;font-weight:900;">☕ +Vé Roll</span>
-            </div>
-          </div>
-
-          <div class="lobby-brand-title app-center-brand">
-            <h2>🃏 TIẾN LÊN MIỀN NAM • GENSHIN IMPACT</h2>
-            <p>Nhất Ăn Tất • Đếm Lá • Thời Gian Lượt 30 Giây</p>
-          </div>
-
-          <div class="app-topbar-right">
-            <div class="arena-theme-pills" id="lobby-arena-theme-pills" title="Chọn Sân Đấu Anime">
-              <button class="arena-pill active" data-theme="inazuma" onclick="window.tienLenGame.selectArenaTheme('inazuma')">⚡ Inazuma</button>
-              <button class="arena-pill" data-theme="fontaine" onclick="window.tienLenGame.selectArenaTheme('fontaine')">💧 Fontaine</button>
-              <button class="arena-pill" data-theme="abyss" onclick="window.tienLenGame.selectArenaTheme('abyss')">🌌 Vực Sâu</button>
-              <button class="arena-pill" data-theme="natlan" onclick="window.tienLenGame.selectArenaTheme('natlan')">🔥 Natlan</button>
-              <button class="arena-pill" data-theme="cryo" onclick="window.tienLenGame.selectArenaTheme('cryo')">❄️ Băng Hoa</button>
-            </div>
-            <button class="top-fullscreen-btn" id="btn-lobby-top-fullscreen" onclick="window.tienLenGame.toggleFullscreen()" title="Bật / Tắt chế độ Toàn màn hình trên điện thoại &amp; máy tính">
-              ⛶ Toàn màn hình
+        <!-- TOP BAR KIỂU GAME TIẾN LÊN FACEBOOK: TRÁI (BACK + AVATAR + XU) | PHẢI (4 NÚT TRÒN ICON) -->
+        <div class="modal-header home-lobby-header app-lobby-topbar fb-lobby-topbar">
+          <div class="fb-topbar-left">
+            <button class="fb-circle-btn" id="btn-close-wifi" title="Quay lại bàn đang đánh" aria-label="Vào Bàn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 14 4 9 9 4"/><path d="M20 20v-7a4 4 0 0 0-4-4H4"/></svg>
             </button>
-            <button class="close-modal-btn app-return-match-btn" id="btn-close-wifi" title="Đóng Sảnh Chờ để vào bàn đang đánh">
-              ▶️ Vào Bàn
+            <div class="app-player-capsule fb-player-capsule">
+              <div class="app-player-avatar-btn" id="lobby-avatar-preview" onclick="window.tienLenGame.openInventoryModal('avatars')" title="Bấm để mở Kho Đồ đổi Avatar &amp; Trang Bị">
+                😎
+              </div>
+              <div class="app-player-name-wrap">
+                <input type="text" id="input-player-name" value="Nhà Lữ Hành" maxlength="18" placeholder="Nhập tên..." aria-label="Tên nhân vật" />
+              </div>
+              <div class="lobby-coin-pill fb-coin-pill" onclick="window.tienLenGame.openTopupModal()" title="Số dư Xu &amp; Vé Roll — Bấm để Ủng Hộ &amp; Nhận Vé Roll">
+                <span class="fb-coin-badge">$</span>
+                <strong id="lobby-balance-display">20,000</strong>
+                <span class="fb-wish-mini"><strong id="lobby-wishes-display">0</strong>★</span>
+                <span class="fb-plus-btn" aria-hidden="true">+</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="fb-topbar-right">
+            <button class="fb-circle-btn" id="btn-lobby-open-rules" title="Luật Chơi &amp; Bảng Tính Phạt" aria-label="Luật Chơi">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            </button>
+            <button class="fb-circle-btn" id="btn-lobby-account" onclick="window.tienLenGame.openAccountModal()" title="Tài Khoản &amp; Đồng Bộ Đám Mây" aria-label="Tài Khoản">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              <span class="sr-only" id="lobby-account-label">Tài Khoản</span>
+            </button>
+            <button class="fb-circle-btn" id="btn-lobby-top-fullscreen" onclick="window.tienLenGame.toggleFullscreen()" title="Toàn Màn Hình" aria-label="Toàn Màn Hình">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg>
+            </button>
+            <button class="fb-circle-btn" id="btn-lobby-toggle-settings" onclick="document.getElementById('lobby-drawer-rewards').classList.add('hidden');document.getElementById('lobby-drawer-settings').classList.toggle('hidden');" title="Menu Cài Đặt, Sân Đấu, Nhạc Nền &amp; Tải App" aria-label="Menu Cài Đặt">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
             </button>
           </div>
         </div>
 
-        <div class="modal-body wifi-body home-lobby-body app-lobby-main">
-          <!-- THÔNG BÁO TẠO TÀI KHOẢN GỌN 1 DÒNG CHO NGƯỜI CHƠI CHƯA ĐĂNG NHẬP -->
+        <div class="modal-body wifi-body home-lobby-body app-lobby-main fb-lobby-main">
+          <!-- THÔNG BÁO TẠO TÀI KHOẢN GỌN CHO KHÁCH CHƯA ĐĂNG NHẬP -->
           <div class="account-guest-banner compact-guest-banner" id="lobby-account-guest-banner">
             <div class="account-guest-banner-text">
-              🛡️ <strong>Chưa đăng nhập!</strong> Lưu Đám Mây giữ nguyên 100% Xu, Nộ 5★, Bài 4★ &amp; Avatar:
+              <strong>Chưa đăng nhập!</strong> Lưu đám mây Xu, Nộ 5★ &amp; Bài 4★:
             </div>
             <button class="account-banner-cta" onclick="window.tienLenGame.openAccountModal('register')">
-              🔐 Tạo Tài Khoản
+              Tạo Tài Khoản
             </button>
           </div>
 
-          <!-- TÂM ĐIỂM GIỮA MÀN HÌNH: 2 NÚT CHẾ ĐỘ CHƠI TO NHẤT (BẤM VÀO MỞ CỬA SỔ RIÊNG) -->
-          <div class="app-center-hero-modes">
+          <!-- 4 THẺ ĐỨNG CHÍNH GIỮA SẢNH Y HỆT GAME TIẾN LÊN FACEBOOK -->
+          <div class="app-center-hero-modes fb-four-cards">
             <div class="mode-select-card hero-big-mode-card mode-bot-hero active" id="mode-card-bot" onclick="window.tienLenGame.openModeSetupModal('bot')">
               <div class="hero-mode-bg" style="background-image: url('fanart/raiden.jpg');"></div>
-              <div class="hero-mode-glow"></div>
-              <div class="mode-card-badge">SOLO OFFLINE</div>
               <div class="hero-mode-content">
-                <div class="hero-mode-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 17.5L3 6V3h3l11.5 11.5"/><path d="M13 19l6-6"/><path d="M16 16l4 4"/><path d="M19 21l2-2"/><path d="M9.5 17.5L21 6V3h-3L6.5 14.5"/><path d="M11 19l-6-6"/><path d="M8 16l-4 4"/><path d="M5 21l-2-2"/></svg>
-                </div>
-                <div class="hero-mode-text">
-                  <div class="hero-mode-title">CHƠI VỚI BOT</div>
-                  <div class="hero-mode-sub">Đấu trí cùng 62 Nhân Vật Genshin 5★ có Kỹ Năng Nộ riêng • Chọn bàn 2, 3 hoặc 4 người</div>
-                </div>
-                <div class="hero-mode-cta-pill">MỞ BÀN BOT ▸</div>
+                <div class="hero-mode-title">Chơi với Bot</div>
               </div>
             </div>
 
             <div class="mode-select-card hero-big-mode-card mode-human-hero" id="mode-card-human" onclick="window.tienLenGame.openModeSetupModal('human')">
               <div class="hero-mode-bg" style="background-image: url('fanart/furina.jpg');"></div>
-              <div class="hero-mode-glow"></div>
-              <div class="mode-card-badge mode-badge-online">ONLINE / WIFI</div>
               <div class="hero-mode-content">
-                <div class="hero-mode-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-                </div>
-                <div class="hero-mode-text">
-                  <div class="hero-mode-title">CHƠI VỚI NGƯỜI</div>
-                  <div class="hero-mode-sub">Danh sách nhiều bàn trực tuyến • Tạo phòng (Có/Không Pass) • Tìm bàn theo ID (2 – 4 người)</div>
-                </div>
-                <div class="hero-mode-cta-pill online-pill">DANH SÁCH BÀN ▸</div>
+                <div class="hero-mode-title">Chơi với Người</div>
+              </div>
+            </div>
+
+            <div class="mode-select-card hero-big-mode-card mode-gacha-hero" id="btn-lobby-open-shop" role="button" tabindex="0" title="Mở Sảnh Cầu Nguyện (Gacha Genshin 5★)">
+              <div class="hero-mode-bg" style="background-image: url('fanart/anastasya.jpg');"></div>
+              <div class="hero-mode-content">
+                <div class="hero-mode-title">Cầu Nguyện</div>
+              </div>
+            </div>
+
+            <div class="mode-select-card hero-big-mode-card mode-inventory-hero" id="btn-lobby-inventory" role="button" tabindex="0" onclick="window.tienLenGame.openInventoryModal()" title="Mở Kho Đồ trang bị Nhân Vật 5★, Bài 4★ &amp; Avatar">
+              <div class="hero-mode-bg" style="background-image: url('fanart/zhongli.jpg');"></div>
+              <div class="hero-mode-content">
+                <div class="hero-mode-title">Kho Đồ</div>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- THANH DOCK CHỨC NĂNG GAME APP BÊN DƯỚI (CÁC NÚT NHỎ HƠN XẾP GỌN GÀNG) -->
-        <!-- THANH DOCK CHỨC NĂNG GAME APP BÊN DƯỚI (GỌN 7 NÚT CHÍNH KIỂU GAME BÀI FACEBOOK) -->
+        <!-- NGĂN KÉO PHỤ: QUÀ & NHẬN XU (BẤM NÚT TRÒN GÓC DƯỚI PHẢI ĐỂ MỞ) -->
         <div class="lobby-subdrawer hidden" id="lobby-drawer-rewards">
-          <button class="app-dock-btn dock-ad" id="btn-lobby-watch-ad" title="Bấm nhận ngay +1,600 Xu &amp; xem Video Rick Roll / Verity!">
-            <span class="dock-icon" aria-hidden="true"><svg class="game-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg></span>
+          <button class="app-dock-btn dock-ad" id="btn-lobby-watch-ad" title="Bấm nhận ngay +1,600 Xu &amp; xem Video!">
             <span class="dock-label">Xem QC (+1,600 Xu)</span>
           </button>
-          <a class="app-dock-btn dock-ad sponsor-2roll-direct-link" id="btn-lobby-sponsor-2roll" href="https://uplcm.com/4/12175425" target="_blank" rel="noopener noreferrer" onclick="return window.tienLenGame.onClickDirectSponsor2Roll(event)" title="Mở Trang Nhà Tài Trợ (Monetag / Shopee) nhận ngay +3,200 Xu!" style="text-decoration:none;">
-            <span class="dock-icon" aria-hidden="true"><svg class="game-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg></span>
+          <a class="app-dock-btn dock-ad sponsor-2roll-direct-link" id="btn-lobby-sponsor-2roll" href="https://uplcm.com/4/12175425" target="_blank" rel="noopener noreferrer" onclick="return window.tienLenGame.onClickDirectSponsor2Roll(event)" style="text-decoration:none;">
             <span class="dock-label">Mở Web (+3,200 Xu)</span>
           </a>
-          <button class="app-dock-btn dock-ad" id="btn-lobby-shopee-merch" onclick="window.tienLenGame.openShopeeMerchShelfModal()" title="Kệ Hàng Vật Phẩm Genshin &amp; Bộ Bài Nhựa PVC Giá Rẻ (14k–56k) — Bấm xem sản phẩm nhận ngay +1,600 Xu!">
-            <span class="dock-icon" aria-hidden="true"><svg class="game-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></span>
+          <button class="app-dock-btn dock-ad" id="btn-lobby-shopee-merch" onclick="window.tienLenGame.openShopeeMerchShelfModal()">
             <span class="dock-label">Phụ Kiện 14K (+1,600)</span>
           </button>
-          <button class="app-dock-btn dock-ad" id="btn-lobby-giftcode" onclick="window.tienLenGame.openGiftcodeModal()" title="Vượt Link nhận Giftcode Cá Nhân (+2 Roll = 3,200 Xu • Không Giới Hạn Thời Gian) &amp; Nhập Code Tân Thủ">
-            <span class="dock-icon" aria-hidden="true"><svg class="game-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2"/><path d="M13 17v2"/><path d="M13 11v2"/></svg></span>
+          <button class="app-dock-btn dock-ad" id="btn-lobby-giftcode" onclick="window.tienLenGame.openGiftcodeModal()">
             <span class="dock-label">Giftcode (+3,200)</span>
           </button>
-          <button class="app-dock-btn dock-ad" id="btn-lobby-topup" onclick="window.tienLenGame.openTopupModal()" title="Quầy Ủng Hộ Duy Trì Server &amp; Nhận Vé Cầu Nguyện / Thẻ Tháng">
-            <span class="dock-icon" aria-hidden="true"><svg class="game-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 18V6"/></svg></span>
+          <button class="app-dock-btn dock-ad" id="btn-lobby-topup" onclick="window.tienLenGame.openTopupModal()">
             <span class="dock-label">Ủng Hộ / Vé Roll</span>
           </button>
         </div>
 
+        <!-- NGĂN KÉO PHỤ: MENU CÀI ĐẶT, SÂN ĐẤU & TẢI APP (BẤM NÚT ☰ GÓC TRÊN PHẢI ĐỂ MỞ) -->
         <div class="lobby-subdrawer hidden" id="lobby-drawer-settings">
+          <div class="arena-theme-pills" id="lobby-arena-theme-pills" title="Chọn Sân Đấu Anime">
+            <button class="arena-pill active" data-theme="inazuma" onclick="window.tienLenGame.selectArenaTheme('inazuma')">Inazuma</button>
+            <button class="arena-pill" data-theme="fontaine" onclick="window.tienLenGame.selectArenaTheme('fontaine')">Fontaine</button>
+            <button class="arena-pill" data-theme="abyss" onclick="window.tienLenGame.selectArenaTheme('abyss')">Vực Sâu</button>
+            <button class="arena-pill" data-theme="natlan" onclick="window.tienLenGame.selectArenaTheme('natlan')">Natlan</button>
+            <button class="arena-pill" data-theme="cryo" onclick="window.tienLenGame.selectArenaTheme('cryo')">Băng Hoa</button>
+          </div>
           <button class="app-dock-btn" id="btn-lobby-bgm" title="Đổi bài nhạc nền Genshin Impact hoặc Tắt nhạc">
-            <span class="dock-icon" aria-hidden="true"><svg class="game-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span>
             <span class="dock-label" id="lobby-bgm-label">Nhạc nền: Inazuma</span>
           </button>
-          <button class="app-dock-btn" id="btn-lobby-skip-burst" onclick="window.tienLenGame.toggleSkipBurstAnimations()" title="Bật / Tắt tự động bỏ qua 100% hoạt ảnh Nộ của mọi nhân vật">
+          <button class="app-dock-btn" id="btn-lobby-skip-burst" onclick="window.tienLenGame.toggleSkipBurstAnimations()">
             <span class="dock-label" id="lobby-skip-burst-label">Hoạt Ảnh Nộ: BẬT</span>
           </button>
-          <button class="app-dock-btn" id="btn-lobby-skip-gacha" onclick="window.tienLenGame.toggleSkipGachaAnimations()" title="Bật / Tắt tự động bỏ qua hoạt ảnh sao băng &amp; chào sân khi quay Gacha">
+          <button class="app-dock-btn" id="btn-lobby-skip-gacha" onclick="window.tienLenGame.toggleSkipGachaAnimations()">
             <span class="dock-label" id="lobby-skip-gacha-label">Hoạt Ảnh Gacha: BẬT</span>
           </button>
-          <button class="app-dock-btn" id="btn-lobby-open-rules" title="Xem luật chơi &amp; bảng tính phạt">
-            <span class="dock-icon" aria-hidden="true"><svg class="game-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
-            <span class="dock-label">Luật Chơi</span>
-          </button>
-          <button class="app-dock-btn" id="btn-lobby-fullscreen" onclick="window.tienLenGame.toggleFullscreen()" title="Bật / Tắt chế độ Toàn màn hình trên điện thoại &amp; máy tính">
-            <span class="dock-icon" aria-hidden="true"><svg class="game-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg></span>
+          <button class="app-dock-btn" id="btn-lobby-fullscreen" onclick="window.tienLenGame.toggleFullscreen()">
             <span class="dock-label" id="lobby-fullscreen-label">Toàn Màn Hình</span>
           </button>
-          <a class="app-dock-btn dock-install-apk" id="btn-lobby-download-apk" href="https://github.com/thangdinhbkp-glitch/tien-len-mien-nam-bosskingpig/releases/download/latest/TienLenGenshin.apk" download="TienLenGenshin.apk" title="Tải bản Full TienLenGenshin.apk cho Android" style="text-decoration:none;">
-            <span class="dock-icon" aria-hidden="true"><svg class="game-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></span>
+          <a class="app-dock-btn dock-install-apk" id="btn-lobby-download-apk" href="https://github.com/thangdinhbkp-glitch/tien-len-mien-nam-bosskingpig/releases/download/latest/TienLenGenshin.apk" download="TienLenGenshin.apk" style="text-decoration:none;">
             <span class="dock-label">Tải APK</span>
           </a>
-          <a class="app-dock-btn dock-install-exe" id="btn-lobby-download-exe" href="https://github.com/thangdinhbkp-glitch/tien-len-mien-nam-bosskingpig/releases/download/latest/TienLenGenshin.exe" download="TienLenGenshin.exe" title="Tải bản Full TienLenGenshin.exe cho Windows" style="text-decoration:none;">
-            <span class="dock-icon" aria-hidden="true"><svg class="game-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></span>
+          <a class="app-dock-btn dock-install-exe" id="btn-lobby-download-exe" href="https://github.com/thangdinhbkp-glitch/tien-len-mien-nam-bosskingpig/releases/download/latest/TienLenGenshin.exe" download="TienLenGenshin.exe" style="text-decoration:none;">
             <span class="dock-label">Tải EXE</span>
           </a>
-        </div>
-
-        <div class="app-lobby-dock">
-          <button class="app-dock-btn dock-inventory" id="btn-lobby-inventory" onclick="window.tienLenGame.openInventoryModal()" title="Mở Kho Đồ cá nhân để trang bị Nhân Vật 5★, Decor Bài 4★ &amp; Avatar 3★">
-            <span class="dock-icon" aria-hidden="true"><svg class="game-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></span>
-            <span class="dock-label">Kho Đồ</span>
-          </button>
-          <button class="app-dock-btn dock-gacha" id="btn-lobby-open-shop" title="Mở Sảnh Cầu Nguyện (Gacha Genshin Impact)">
-            <span class="dock-icon" aria-hidden="true"><svg class="game-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>
-            <span class="dock-label">Cầu Nguyện</span>
-          </button>
-          <button class="app-dock-btn dock-quests" id="btn-lobby-quests" title="Hệ thống Nhiệm Vụ Hàng Ngày (4 Nhiệm Vụ • Nhận 2 Roll)">
-            <span class="dock-icon" aria-hidden="true"><svg class="game-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span>
-            <span class="dock-label">Nhiệm Vụ (<span id="lobby-quest-badge">0/4</span>)</span>
-          </button>
-          <button class="app-dock-btn" id="btn-lobby-friends" onclick="window.tienLenGame.openFriendsModal()" title="Danh Sách Người Chơi Toàn Server • Kết Bạn &amp; Mời Bạn Bè" style="position:relative;">
-            <span class="dock-icon" aria-hidden="true"><svg class="game-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
-            <span class="dock-label">Bạn Bè</span>
-            <span id="lobby-friends-badge" class="hidden" style="position:absolute;top:-5px;right:-5px;background:#ef4444;color:#fff;font-size:10.5px;font-weight:900;padding:1px 6px;border-radius:999px;border:1.5px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,0.5);">0</span>
-          </button>
-          <button class="app-dock-btn dock-ad" id="btn-lobby-toggle-rewards" onclick="document.getElementById('lobby-drawer-settings').classList.add('hidden');document.getElementById('lobby-drawer-rewards').classList.toggle('hidden');" title="Nhận Xu miễn phí, Giftcode &amp; Ủng Hộ">
-            <span class="dock-icon" aria-hidden="true"><svg class="game-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg></span>
-            <span class="dock-label">Quà &amp; Xu ▴</span>
-          </button>
-          <button class="app-dock-btn" id="btn-lobby-toggle-settings" onclick="document.getElementById('lobby-drawer-rewards').classList.add('hidden');document.getElementById('lobby-drawer-settings').classList.toggle('hidden');" title="Nhạc nền, Hoạt ảnh, Luật chơi &amp; Tải App">
-            <span class="dock-icon" aria-hidden="true"><svg class="game-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></span>
-            <span class="dock-label">Cài Đặt ▴</span>
-          </button>
-          <button class="app-dock-btn dock-account" id="btn-lobby-account" onclick="window.tienLenGame.openAccountModal()" title="Quản lý Tài Khoản &amp; Đồng bộ Đám Mây">
-            <span class="dock-icon" aria-hidden="true"><svg class="game-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span>
-            <span class="dock-label" id="lobby-account-label">Tài Khoản</span>
-          </button>
-          <button class="app-dock-btn dock-logout hidden" id="btn-lobby-logout" onclick="window.tienLenGame.logoutAccount()" title="Đăng xuất khỏi tài khoản hiện tại">
-            <span class="dock-icon" aria-hidden="true"><svg class="game-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg></span>
+          <button class="app-dock-btn dock-logout hidden" id="btn-lobby-logout" onclick="window.tienLenGame.logoutAccount()">
             <span class="dock-label">Đăng Xuất</span>
           </button>
+        </div>
+
+        <!-- BOTTOM BAR: CHỈ CÁC NÚT TRÒN TÍM CHỈ CÓ ICON Y HỆT ẢNH (TRÁI: BẠN BÈ + ỦY THÁC | PHẢI: QUÀ XU + ỦNG HỘ) -->
+        <div class="app-lobby-dock fb-lobby-bottombar">
+          <div class="fb-bottom-left">
+            <button class="fb-circle-btn" id="btn-lobby-friends" onclick="window.tienLenGame.openFriendsModal()" title="Bạn Bè &amp; Người Chơi Online" aria-label="Bạn Bè">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><line x1="20" y1="8" x2="20" y2="14"/><line x1="23" y1="11" x2="17" y2="11"/></svg>
+              <span id="lobby-friends-badge" class="fb-circle-badge hidden">0</span>
+            </button>
+            <button class="fb-circle-btn" id="btn-lobby-quests" title="Ủy Thác / Nhiệm Vụ Hàng Ngày (Nhận 2 Roll)" aria-label="Ủy Thác">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>
+              <span id="lobby-quest-badge" class="fb-circle-badge">0/4</span>
+            </button>
+          </div>
+
+          <div class="fb-bottom-right">
+            <button class="fb-circle-btn" id="btn-lobby-toggle-rewards" onclick="document.getElementById('lobby-drawer-settings').classList.add('hidden');document.getElementById('lobby-drawer-rewards').classList.toggle('hidden');" title="Quà &amp; Nhận Xu Miễn Phí (Xem QC, Giftcode, Mở Web)" aria-label="Quà và Nhận Xu">
+              <svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><polygon points="8 5 20 12 8 19 8 5"/></svg>
+            </button>
+            <button class="fb-circle-btn" id="btn-lobby-topup-circle" onclick="window.tienLenGame.openTopupModal()" title="Ủng Hộ Server &amp; Nhận Vé Cầu Nguyện" aria-label="Ủng Hộ">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+            </button>
+          </div>
         </div>
       </div>
     </div>

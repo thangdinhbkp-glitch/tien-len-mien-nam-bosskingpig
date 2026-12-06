@@ -9338,6 +9338,251 @@ a:focus-visible,
   }
 }
 
+/* ============================================================================
+   EXACT 4-CARD + PURPLE ROUND-ICON LOBBY (v226 — Matches Screenshot 1:1)
+   ============================================================================ */
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+.fb-lobby-topbar {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 10px !important;
+  padding: 10px 14px !important;
+  background: transparent !important;
+  border-bottom: none !important;
+}
+
+.fb-topbar-left,
+.fb-topbar-right,
+.fb-bottom-left,
+.fb-bottom-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.fb-player-capsule {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  padding: 4px 10px 4px 5px !important;
+  border-radius: 999px !important;
+  background: rgba(255, 255, 255, 0.22) !important;
+  border: 1.5px solid rgba(255, 255, 255, 0.55) !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.24) !important;
+}
+
+.fb-player-capsule input {
+  background: transparent !important;
+  border: none !important;
+  color: #ffffff !important;
+  font-weight: 800 !important;
+  font-size: 13.5px !important;
+  width: 112px !important;
+  padding: 2px 4px !important;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.65);
+}
+
+.fb-coin-pill {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  background: rgba(15, 23, 42, 0.42) !important;
+  border: 1px solid rgba(255, 255, 255, 0.35) !important;
+  border-radius: 999px !important;
+  padding: 3px 4px 3px 4px !important;
+  color: #fde047 !important;
+  font-size: 13px !important;
+  cursor: pointer;
+}
+
+.fb-coin-badge {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #fde047 0%, #d97706 100%);
+  border: 1.5px solid #fef08a;
+  color: #78350f;
+  font-weight: 900;
+  font-size: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.fb-wish-mini {
+  color: #f9a8d4;
+  font-size: 11.5px;
+  font-weight: 800;
+}
+
+.fb-plus-btn {
+  width: 24px;
+  height: 24px;
+  border-radius: 7px;
+  background: linear-gradient(180deg, #4ade80 0%, #16a34a 100%);
+  border: 1.5px solid #bbf7d0;
+  border-bottom: 2px solid #14532d;
+  color: #ffffff;
+  font-weight: 900;
+  font-size: 16px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Pure Round 3D Glossy Purple Icon Buttons (Exact match to screenshot) */
+.fb-circle-btn {
+  position: relative;
+  width: 44px !important;
+  height: 44px !important;
+  min-width: 44px !important;
+  min-height: 44px !important;
+  padding: 0 !important;
+  border-radius: 50% !important;
+  background: radial-gradient(circle at 35% 22%, #d8b4fe 0%, #9333ea 42%, #6b21a8 100%) !important;
+  border: 2px solid rgba(255, 255, 255, 0.72) !important;
+  border-bottom: 3.5px solid #4c1d95 !important;
+  color: #ffffff !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  cursor: pointer;
+  box-shadow:
+    inset 0 2px 3px rgba(255, 255, 255, 0.55),
+    0 5px 12px rgba(0, 0, 0, 0.38) !important;
+  transition: transform 0.12s ease, filter 0.15s ease;
+}
+
+.fb-circle-btn svg {
+  width: 21px;
+  height: 21px;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.35));
+}
+
+.fb-circle-btn:hover {
+  filter: brightness(1.12);
+  transform: translateY(-2px);
+}
+
+.fb-circle-btn:active {
+  transform: translateY(1px) scale(0.95);
+}
+
+.fb-circle-badge {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #f87171 0%, #dc2626 100%);
+  border: 1.5px solid #ffffff;
+  color: #ffffff;
+  font-size: 10.5px;
+  font-weight: 900;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+}
+
+.fb-circle-badge.hidden {
+  display: none !important;
+}
+
+/* 4 Equal Vertical Poster Cards in Center */
+.fb-four-cards {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 195px)) !important;
+  justify-content: center !important;
+  gap: 16px !important;
+  width: 100%;
+  padding: 6px 0;
+}
+
+.fb-four-cards .mode-select-card.hero-big-mode-card {
+  min-height: 245px !important;
+  border-radius: 18px !important;
+  border: 3px solid rgba(255, 255, 255, 0.9) !important;
+  box-shadow:
+    0 12px 28px rgba(0, 0, 0, 0.42),
+    inset 0 2px 0 rgba(255, 255, 255, 0.6) !important;
+  cursor: pointer;
+}
+
+.fb-four-cards .mode-gacha-hero {
+  background: linear-gradient(180deg, #ec4899 0%, #be185d 60%, #831843 100%) !important;
+}
+
+.fb-four-cards .mode-inventory-hero {
+  background: linear-gradient(180deg, #22c55e 0%, #15803d 60%, #14532d 100%) !important;
+}
+
+.fb-four-cards .hero-mode-title {
+  font-size: 18px !important;
+  font-weight: 900 !important;
+}
+
+/* Bottom Bar: Transparent Split Left / Right Round Icons */
+.fb-lobby-bottombar {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  justify-content: space-between !important;
+  padding: 6px 16px 12px !important;
+}
+
+@media (max-width: 780px) {
+  .fb-four-cards {
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+  }
+  .fb-four-cards .mode-select-card.hero-big-mode-card {
+    min-height: 155px !important;
+    padding: 10px 6px !important;
+    border-width: 2px !important;
+  }
+  .fb-four-cards .hero-mode-title {
+    font-size: 13px !important;
+  }
+  .fb-circle-btn {
+    width: 38px !important;
+    height: 38px !important;
+    min-width: 38px !important;
+    min-height: 38px !important;
+  }
+  .fb-circle-btn svg {
+    width: 18px;
+    height: 18px;
+  }
+  .fb-player-capsule input {
+    width: 76px !important;
+    font-size: 12px !important;
+  }
+}
+
+@media (max-width: 480px) and (orientation: portrait) {
+  .fb-four-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+  }
+  .fb-four-cards .mode-select-card.hero-big-mode-card {
+    min-height: 150px !important;
+  }
+}
+
 
 
 

@@ -29283,12 +29283,6 @@ class TienLenGame {
     this.naviaFlushStraightTurn = false;
     activeNaviaFlushStraight = false;
     this.naviaLockedTargetId = null;
-    this.danicaResonanceTurn = false;
-    this.anastasyaFrozenCardIds = new Set();
-    this.anastasyaFreezeOwnerId = null;
-    this.anastasyaNextRoundSkipSeatIds = new Set();
-    this.anastasyaSilenceOwnerId = null;
-    this.anastasyaSilenceRoundsLeft = 0;
     this.naviaLockedCardIds = new Set();
     activeNaviaLockedCardIds = this.naviaLockedCardIds;
     this.zhongliPetrifiedCardIds = new Set();
